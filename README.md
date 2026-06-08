@@ -2,7 +2,7 @@
 
 **Portofolio Data Analyst**
 
-![](images/eda_03_monthly_trend.png)
+![](images/ecommerce_dashboard.png)
 
 ## Deskripsi
 Exploratory Data Analysis pada dataset simulasi marketplace Indonesia
