@@ -1,0 +1,2001 @@
+customer_id,gender,age_group,province,member_since,is_premium
+CST0001,Perempuan,55+,Kalimantan Timur,2019-02-16,False
+CST0002,Laki-laki,25-34,Jawa Barat,2020-01-12,False
+CST0003,Perempuan,<18,Jawa Tengah,2021-11-04,False
+CST0004,Perempuan,18-24,DKI Jakarta,2019-05-30,False
+CST0005,Perempuan,25-34,DKI Jakarta,2018-07-26,False
+CST0006,Laki-laki,25-34,DKI Jakarta,2020-08-05,False
+CST0007,Laki-laki,18-24,DKI Jakarta,2023-01-03,False
+CST0008,Perempuan,45-54,Jawa Barat,2023-06-22,False
+CST0009,Laki-laki,25-34,Jawa Timur,2022-07-31,False
+CST0010,Laki-laki,45-54,Jawa Tengah,2023-01-05,False
+CST0011,Laki-laki,35-44,Sulawesi Selatan,2022-04-10,False
+CST0012,Perempuan,35-44,Banten,2023-01-22,False
+CST0013,Laki-laki,25-34,Jawa Tengah,2022-07-15,False
+CST0014,Laki-laki,25-34,Jawa Timur,2019-08-25,False
+CST0015,Laki-laki,25-34,Jawa Timur,2021-09-05,False
+CST0016,Perempuan,25-34,Jawa Timur,2019-12-13,False
+CST0017,Perempuan,25-34,Kalimantan Timur,2020-09-08,False
+CST0018,Perempuan,55+,Jawa Barat,2021-04-18,False
+CST0019,Laki-laki,35-44,DKI Jakarta,2021-10-23,False
+CST0020,Perempuan,35-44,Banten,2020-04-09,False
+CST0021,Laki-laki,45-54,DKI Jakarta,2019-07-04,True
+CST0022,Laki-laki,18-24,Sumatera Selatan,2019-10-08,False
+CST0023,Laki-laki,18-24,Kalimantan Timur,2021-05-29,True
+CST0024,Laki-laki,25-34,DKI Jakarta,2020-04-25,False
+CST0025,Laki-laki,25-34,DKI Jakarta,2019-03-26,False
+CST0026,Perempuan,35-44,Jawa Timur,2018-02-13,False
+CST0027,Perempuan,25-34,Jawa Tengah,2022-05-01,False
+CST0028,Laki-laki,25-34,Jawa Barat,2019-10-21,False
+CST0029,Perempuan,25-34,Sumatera Utara,2019-12-29,False
+CST0030,Laki-laki,18-24,Jawa Tengah,2023-09-26,True
+CST0031,Laki-laki,25-34,Jawa Barat,2020-11-13,False
+CST0032,Perempuan,35-44,DKI Jakarta,2022-08-08,False
+CST0033,Perempuan,18-24,Sulawesi Selatan,2021-04-12,True
+CST0034,Laki-laki,25-34,DKI Jakarta,2021-02-16,False
+CST0035,Laki-laki,25-34,Kalimantan Timur,2022-08-19,False
+CST0036,Perempuan,18-24,Jawa Timur,2023-01-30,True
+CST0037,Perempuan,18-24,Jawa Tengah,2023-05-02,False
+CST0038,Perempuan,55+,DI Yogyakarta,2021-09-27,False
+CST0039,Laki-laki,25-34,DI Yogyakarta,2019-03-14,False
+CST0040,Laki-laki,18-24,Jawa Barat,2021-12-22,False
+CST0041,Perempuan,18-24,DKI Jakarta,2019-03-02,False
+CST0042,Laki-laki,35-44,Sulawesi Selatan,2020-08-25,False
+CST0043,Perempuan,25-34,Jawa Timur,2021-11-05,True
+CST0044,Perempuan,25-34,DKI Jakarta,2019-05-01,False
+CST0045,Laki-laki,18-24,Sumatera Selatan,2022-10-22,False
+CST0046,Perempuan,45-54,DKI Jakarta,2022-04-29,True
+CST0047,Perempuan,25-34,DKI Jakarta,2023-03-12,False
+CST0048,Laki-laki,25-34,DKI Jakarta,2018-02-20,True
+CST0049,Perempuan,25-34,Jawa Tengah,2020-11-23,False
+CST0050,Perempuan,25-34,Banten,2022-07-18,False
+CST0051,Perempuan,45-54,Jawa Barat,2022-06-01,True
+CST0052,Laki-laki,45-54,Jawa Barat,2023-04-12,False
+CST0053,Perempuan,18-24,Jawa Barat,2018-07-24,False
+CST0054,Perempuan,45-54,Banten,2020-12-29,False
+CST0055,Laki-laki,35-44,DKI Jakarta,2019-06-17,False
+CST0056,Laki-laki,45-54,Lampung,2021-06-18,True
+CST0057,Perempuan,18-24,Jawa Barat,2018-09-08,False
+CST0058,Laki-laki,25-34,Papua,2018-05-15,False
+CST0059,Perempuan,18-24,DKI Jakarta,2022-06-03,True
+CST0060,Perempuan,35-44,Sulawesi Selatan,2019-02-11,False
+CST0061,Perempuan,<18,Jawa Barat,2018-04-12,False
+CST0062,Laki-laki,25-34,DKI Jakarta,2021-10-16,True
+CST0063,Perempuan,25-34,DI Yogyakarta,2022-04-01,False
+CST0064,Laki-laki,25-34,Kalimantan Timur,2022-06-20,False
+CST0065,Perempuan,25-34,Jawa Timur,2021-08-09,True
+CST0066,Perempuan,35-44,Sumatera Utara,2019-02-08,False
+CST0067,Perempuan,25-34,Jawa Tengah,2020-03-24,False
+CST0068,Perempuan,35-44,Kalimantan Timur,2022-06-18,True
+CST0069,Perempuan,18-24,Jawa Barat,2020-10-23,False
+CST0070,Laki-laki,25-34,Jawa Timur,2020-10-17,False
+CST0071,Perempuan,25-34,Jawa Timur,2021-07-04,False
+CST0072,Perempuan,<18,Jawa Barat,2022-02-28,False
+CST0073,Laki-laki,25-34,Sumatera Selatan,2018-08-08,False
+CST0074,Laki-laki,35-44,DKI Jakarta,2023-06-28,True
+CST0075,Perempuan,25-34,DKI Jakarta,2018-06-22,False
+CST0076,Laki-laki,35-44,Jawa Tengah,2021-11-14,True
+CST0077,Perempuan,25-34,Banten,2019-05-17,False
+CST0078,Perempuan,18-24,DKI Jakarta,2022-12-18,True
+CST0079,Laki-laki,18-24,Jawa Barat,2020-03-08,False
+CST0080,Perempuan,25-34,Riau,2020-07-18,False
+CST0081,Laki-laki,18-24,Jawa Barat,2019-12-24,False
+CST0082,Laki-laki,18-24,Banten,2021-08-26,False
+CST0083,Perempuan,25-34,Sumatera Utara,2021-06-28,True
+CST0084,Perempuan,25-34,Jawa Timur,2019-05-03,False
+CST0085,Perempuan,25-34,Riau,2023-05-12,False
+CST0086,Perempuan,35-44,Sumatera Utara,2021-05-02,False
+CST0087,Perempuan,25-34,Jawa Timur,2022-01-04,False
+CST0088,Laki-laki,25-34,Jawa Tengah,2018-11-09,False
+CST0089,Laki-laki,35-44,Banten,2018-03-20,False
+CST0090,Perempuan,25-34,Jawa Tengah,2019-11-06,False
+CST0091,Perempuan,25-34,DI Yogyakarta,2022-10-04,False
+CST0092,Perempuan,25-34,Jawa Barat,2018-01-14,False
+CST0093,Perempuan,<18,Jawa Barat,2023-08-08,False
+CST0094,Laki-laki,35-44,DKI Jakarta,2020-11-03,False
+CST0095,Perempuan,25-34,DKI Jakarta,2018-02-02,False
+CST0096,Perempuan,45-54,DKI Jakarta,2021-12-30,True
+CST0097,Laki-laki,35-44,DI Yogyakarta,2018-09-14,False
+CST0098,Laki-laki,25-34,Banten,2018-02-03,False
+CST0099,Perempuan,18-24,Banten,2023-08-29,True
+CST0100,Laki-laki,18-24,Jawa Tengah,2021-07-07,False
+CST0101,Laki-laki,25-34,Kalimantan Timur,2023-01-24,False
+CST0102,Laki-laki,25-34,Jawa Timur,2018-12-25,False
+CST0103,Perempuan,18-24,DI Yogyakarta,2020-01-24,False
+CST0104,Perempuan,25-34,Jawa Barat,2022-05-22,False
+CST0105,Perempuan,18-24,Lampung,2019-02-08,False
+CST0106,Perempuan,55+,Banten,2021-05-10,False
+CST0107,Laki-laki,18-24,Jawa Barat,2021-10-31,False
+CST0108,Perempuan,45-54,Jawa Tengah,2018-10-05,False
+CST0109,Laki-laki,45-54,Jawa Tengah,2018-04-22,False
+CST0110,Laki-laki,25-34,DKI Jakarta,2023-06-10,False
+CST0111,Perempuan,35-44,Jawa Tengah,2019-01-27,False
+CST0112,Perempuan,25-34,Jawa Barat,2020-08-26,False
+CST0113,Laki-laki,25-34,DKI Jakarta,2020-11-21,False
+CST0114,Laki-laki,25-34,Riau,2018-09-26,False
+CST0115,Perempuan,18-24,Banten,2023-07-23,False
+CST0116,Laki-laki,25-34,DI Yogyakarta,2018-10-02,False
+CST0117,Laki-laki,25-34,Banten,2020-01-13,False
+CST0118,Laki-laki,25-34,Jawa Barat,2018-03-27,False
+CST0119,Laki-laki,18-24,Jawa Timur,2019-02-08,False
+CST0120,Perempuan,25-34,Banten,2023-08-08,False
+CST0121,Laki-laki,18-24,Aceh,2020-11-20,False
+CST0122,Laki-laki,18-24,Jawa Barat,2023-03-10,False
+CST0123,Perempuan,18-24,DI Yogyakarta,2018-10-03,False
+CST0124,Perempuan,18-24,Lampung,2019-10-13,True
+CST0125,Laki-laki,18-24,Banten,2022-06-10,False
+CST0126,Laki-laki,35-44,Riau,2021-01-10,False
+CST0127,Laki-laki,18-24,Jawa Barat,2023-03-29,False
+CST0128,Perempuan,25-34,Aceh,2019-08-09,False
+CST0129,Perempuan,18-24,Sumatera Utara,2018-05-09,False
+CST0130,Perempuan,45-54,DKI Jakarta,2018-09-13,True
+CST0131,Perempuan,25-34,Sumatera Selatan,2018-08-19,False
+CST0132,Perempuan,18-24,Jawa Timur,2021-03-06,False
+CST0133,Perempuan,25-34,Jawa Timur,2022-07-06,False
+CST0134,Perempuan,25-34,Jawa Tengah,2023-08-10,False
+CST0135,Laki-laki,25-34,DKI Jakarta,2018-09-17,False
+CST0136,Perempuan,18-24,Jawa Timur,2020-04-22,False
+CST0137,Laki-laki,55+,Kalimantan Timur,2023-05-26,False
+CST0138,Laki-laki,25-34,DKI Jakarta,2018-09-22,True
+CST0139,Perempuan,25-34,Jawa Barat,2019-01-27,False
+CST0140,Laki-laki,35-44,DKI Jakarta,2020-06-19,False
+CST0141,Perempuan,25-34,Jawa Timur,2019-08-11,False
+CST0142,Perempuan,35-44,Sumatera Utara,2021-02-26,False
+CST0143,Perempuan,25-34,Bali,2021-07-18,False
+CST0144,Perempuan,35-44,Riau,2019-04-11,False
+CST0145,Laki-laki,18-24,Jawa Tengah,2021-04-08,False
+CST0146,Perempuan,35-44,Jawa Barat,2023-05-27,False
+CST0147,Perempuan,35-44,Lampung,2020-11-15,False
+CST0148,Perempuan,18-24,Sulawesi Selatan,2019-05-03,False
+CST0149,Perempuan,18-24,Jawa Tengah,2020-08-07,False
+CST0150,Laki-laki,25-34,Banten,2019-02-10,False
+CST0151,Perempuan,55+,Lampung,2020-11-15,False
+CST0152,Laki-laki,18-24,Sumatera Utara,2021-01-11,True
+CST0153,Perempuan,25-34,Jawa Barat,2018-12-30,False
+CST0154,Laki-laki,18-24,Sumatera Utara,2021-10-22,False
+CST0155,Perempuan,25-34,DKI Jakarta,2020-12-19,False
+CST0156,Laki-laki,25-34,Jawa Barat,2019-07-05,False
+CST0157,Laki-laki,55+,Jawa Timur,2022-07-17,False
+CST0158,Perempuan,25-34,DKI Jakarta,2018-10-19,False
+CST0159,Perempuan,35-44,DKI Jakarta,2023-05-15,True
+CST0160,Perempuan,25-34,DKI Jakarta,2022-12-23,False
+CST0161,Perempuan,18-24,Banten,2018-07-10,False
+CST0162,Perempuan,25-34,Bali,2019-04-06,False
+CST0163,Perempuan,25-34,Papua,2023-04-04,False
+CST0164,Laki-laki,55+,Jawa Barat,2018-09-28,False
+CST0165,Perempuan,35-44,Jawa Tengah,2021-03-03,False
+CST0166,Laki-laki,18-24,Riau,2018-06-20,True
+CST0167,Perempuan,18-24,DKI Jakarta,2021-12-09,False
+CST0168,Perempuan,18-24,Sumatera Utara,2018-01-28,False
+CST0169,Perempuan,45-54,Sulawesi Selatan,2018-05-16,False
+CST0170,Perempuan,35-44,DKI Jakarta,2020-06-06,True
+CST0171,Perempuan,35-44,DI Yogyakarta,2022-03-09,False
+CST0172,Perempuan,25-34,Bali,2021-06-18,False
+CST0173,Laki-laki,25-34,DKI Jakarta,2020-05-05,True
+CST0174,Perempuan,25-34,DKI Jakarta,2021-06-05,False
+CST0175,Laki-laki,18-24,DKI Jakarta,2019-05-24,True
+CST0176,Perempuan,25-34,Jawa Barat,2021-08-19,False
+CST0177,Laki-laki,18-24,Jawa Timur,2023-09-13,False
+CST0178,Laki-laki,18-24,Jawa Tengah,2020-10-22,False
+CST0179,Laki-laki,45-54,Jawa Barat,2018-12-28,False
+CST0180,Perempuan,35-44,Lampung,2021-05-03,False
+CST0181,Perempuan,25-34,Jawa Barat,2019-08-29,False
+CST0182,Laki-laki,25-34,DKI Jakarta,2023-02-07,False
+CST0183,Perempuan,25-34,Jawa Barat,2021-08-24,False
+CST0184,Laki-laki,35-44,Jawa Tengah,2022-07-29,False
+CST0185,Perempuan,35-44,Jawa Timur,2019-12-17,False
+CST0186,Perempuan,35-44,Jawa Barat,2018-12-14,False
+CST0187,Perempuan,35-44,DKI Jakarta,2021-07-01,True
+CST0188,Perempuan,18-24,Bali,2019-02-03,True
+CST0189,Laki-laki,25-34,Papua,2021-09-19,False
+CST0190,Perempuan,25-34,Jawa Barat,2021-04-14,False
+CST0191,Perempuan,25-34,Jawa Barat,2022-05-05,False
+CST0192,Perempuan,35-44,Jawa Tengah,2020-04-01,False
+CST0193,Perempuan,25-34,Sumatera Utara,2020-06-20,False
+CST0194,Laki-laki,18-24,Jawa Barat,2020-08-02,False
+CST0195,Perempuan,25-34,Sumatera Selatan,2023-02-13,True
+CST0196,Perempuan,55+,Jawa Tengah,2018-11-30,False
+CST0197,Laki-laki,18-24,Jawa Timur,2020-11-09,True
+CST0198,Laki-laki,25-34,Banten,2018-12-21,False
+CST0199,Laki-laki,25-34,Aceh,2021-04-11,False
+CST0200,Perempuan,18-24,Bali,2021-04-27,False
+CST0201,Perempuan,25-34,DKI Jakarta,2020-04-03,False
+CST0202,Laki-laki,35-44,Jawa Barat,2020-10-22,False
+CST0203,Laki-laki,25-34,Jawa Timur,2023-03-12,False
+CST0204,Perempuan,45-54,Jawa Barat,2018-06-17,False
+CST0205,Perempuan,18-24,Sumatera Utara,2019-06-20,False
+CST0206,Laki-laki,18-24,Bali,2023-05-03,False
+CST0207,Laki-laki,45-54,Sumatera Utara,2022-06-08,False
+CST0208,Perempuan,25-34,Papua,2020-08-07,False
+CST0209,Laki-laki,25-34,Jawa Barat,2018-07-26,False
+CST0210,Laki-laki,35-44,DI Yogyakarta,2019-06-28,True
+CST0211,Perempuan,25-34,Sulawesi Selatan,2018-05-09,True
+CST0212,Perempuan,35-44,Jawa Barat,2022-01-10,False
+CST0213,Laki-laki,18-24,Sumatera Utara,2023-09-14,False
+CST0214,Laki-laki,18-24,DKI Jakarta,2023-01-11,False
+CST0215,Laki-laki,18-24,Sulawesi Selatan,2018-03-18,False
+CST0216,Laki-laki,35-44,Jawa Tengah,2019-01-04,True
+CST0217,Perempuan,18-24,Jawa Barat,2019-06-10,True
+CST0218,Laki-laki,35-44,Banten,2018-12-15,False
+CST0219,Perempuan,45-54,Banten,2019-05-21,True
+CST0220,Perempuan,25-34,DKI Jakarta,2019-10-05,False
+CST0221,Laki-laki,25-34,DKI Jakarta,2018-08-26,False
+CST0222,Laki-laki,25-34,Jawa Timur,2021-07-27,False
+CST0223,Perempuan,25-34,Jawa Tengah,2022-05-20,False
+CST0224,Perempuan,25-34,DI Yogyakarta,2021-12-26,False
+CST0225,Perempuan,25-34,Lampung,2022-08-01,False
+CST0226,Laki-laki,55+,Jawa Timur,2023-01-21,True
+CST0227,Perempuan,45-54,Sulawesi Selatan,2023-01-29,False
+CST0228,Perempuan,45-54,Jawa Timur,2018-12-21,True
+CST0229,Perempuan,45-54,Sumatera Utara,2019-07-13,True
+CST0230,Laki-laki,25-34,DKI Jakarta,2023-04-02,False
+CST0231,Perempuan,25-34,Jawa Barat,2021-06-08,False
+CST0232,Perempuan,45-54,Banten,2022-08-09,True
+CST0233,Laki-laki,25-34,DKI Jakarta,2021-03-15,True
+CST0234,Perempuan,55+,Sumatera Utara,2021-03-21,True
+CST0235,Laki-laki,25-34,Kalimantan Timur,2022-12-20,False
+CST0236,Laki-laki,25-34,Jawa Barat,2019-10-25,False
+CST0237,Laki-laki,35-44,Jawa Timur,2018-01-21,True
+CST0238,Perempuan,55+,Kalimantan Timur,2021-05-26,False
+CST0239,Laki-laki,18-24,Sulawesi Selatan,2018-06-11,False
+CST0240,Perempuan,35-44,Jawa Barat,2018-05-10,False
+CST0241,Perempuan,25-34,Jawa Barat,2023-05-05,False
+CST0242,Laki-laki,18-24,Banten,2018-08-13,False
+CST0243,Perempuan,35-44,Jawa Tengah,2022-11-17,False
+CST0244,Perempuan,25-34,DKI Jakarta,2019-08-03,False
+CST0245,Perempuan,35-44,Jawa Barat,2022-01-17,True
+CST0246,Perempuan,25-34,Sumatera Selatan,2018-04-17,False
+CST0247,Perempuan,25-34,Banten,2020-04-19,False
+CST0248,Laki-laki,25-34,Papua,2021-03-10,False
+CST0249,Perempuan,25-34,Sulawesi Selatan,2021-03-03,False
+CST0250,Laki-laki,18-24,Riau,2019-10-29,True
+CST0251,Perempuan,55+,DKI Jakarta,2023-05-26,False
+CST0252,Laki-laki,25-34,Sulawesi Selatan,2019-05-27,True
+CST0253,Perempuan,35-44,DKI Jakarta,2018-09-07,False
+CST0254,Perempuan,25-34,Banten,2020-06-07,False
+CST0255,Perempuan,25-34,Jawa Timur,2020-10-20,False
+CST0256,Laki-laki,25-34,Jawa Barat,2019-08-22,False
+CST0257,Perempuan,25-34,DI Yogyakarta,2020-01-23,False
+CST0258,Perempuan,25-34,Kalimantan Timur,2019-08-23,True
+CST0259,Perempuan,25-34,DKI Jakarta,2023-08-27,False
+CST0260,Laki-laki,25-34,Jawa Tengah,2022-10-25,True
+CST0261,Perempuan,18-24,Jawa Barat,2021-08-10,False
+CST0262,Perempuan,25-34,Jawa Timur,2023-01-20,False
+CST0263,Laki-laki,18-24,Kalimantan Timur,2021-05-27,False
+CST0264,Perempuan,18-24,Jawa Barat,2018-08-22,False
+CST0265,Perempuan,45-54,Riau,2021-11-14,True
+CST0266,Perempuan,25-34,DKI Jakarta,2023-04-10,False
+CST0267,Laki-laki,25-34,Banten,2023-10-01,False
+CST0268,Perempuan,25-34,Banten,2023-08-25,True
+CST0269,Perempuan,45-54,Jawa Barat,2019-03-17,False
+CST0270,Laki-laki,25-34,Jawa Barat,2021-02-09,False
+CST0271,Perempuan,35-44,Kalimantan Timur,2018-01-07,False
+CST0272,Perempuan,25-34,Sulawesi Selatan,2022-05-06,False
+CST0273,Perempuan,55+,Jawa Barat,2020-04-05,True
+CST0274,Laki-laki,35-44,Jawa Tengah,2021-06-22,False
+CST0275,Perempuan,35-44,DKI Jakarta,2021-08-03,False
+CST0276,Perempuan,18-24,DKI Jakarta,2022-06-16,True
+CST0277,Laki-laki,18-24,Jawa Timur,2020-11-02,False
+CST0278,Laki-laki,18-24,DKI Jakarta,2021-03-15,False
+CST0279,Perempuan,18-24,Kalimantan Timur,2019-04-23,False
+CST0280,Perempuan,35-44,Sumatera Utara,2019-12-16,True
+CST0281,Laki-laki,18-24,Riau,2022-08-04,False
+CST0282,Perempuan,18-24,Banten,2019-05-24,False
+CST0283,Laki-laki,18-24,Riau,2019-01-17,False
+CST0284,Perempuan,18-24,Jawa Tengah,2021-03-26,True
+CST0285,Perempuan,18-24,Jawa Tengah,2023-01-20,False
+CST0286,Perempuan,35-44,Papua,2021-04-01,False
+CST0287,Laki-laki,25-34,Banten,2018-10-02,False
+CST0288,Perempuan,<18,DKI Jakarta,2022-09-15,False
+CST0289,Laki-laki,25-34,Sumatera Utara,2021-01-05,False
+CST0290,Laki-laki,25-34,Sumatera Selatan,2023-02-04,False
+CST0291,Perempuan,18-24,Bali,2023-09-23,True
+CST0292,Perempuan,35-44,Jawa Tengah,2019-12-19,False
+CST0293,Laki-laki,35-44,Banten,2018-11-14,True
+CST0294,Perempuan,35-44,Papua,2019-06-18,False
+CST0295,Perempuan,35-44,DKI Jakarta,2022-05-28,True
+CST0296,Laki-laki,<18,Banten,2022-11-12,False
+CST0297,Perempuan,55+,Jawa Barat,2021-05-29,False
+CST0298,Perempuan,35-44,Banten,2021-08-26,False
+CST0299,Perempuan,45-54,Jawa Tengah,2021-04-15,False
+CST0300,Perempuan,<18,DKI Jakarta,2022-11-30,False
+CST0301,Perempuan,45-54,DKI Jakarta,2023-09-17,True
+CST0302,Laki-laki,35-44,Jawa Tengah,2021-12-25,False
+CST0303,Perempuan,35-44,DKI Jakarta,2023-04-18,False
+CST0304,Perempuan,18-24,Jawa Barat,2020-01-17,False
+CST0305,Laki-laki,35-44,Kalimantan Timur,2020-04-20,False
+CST0306,Perempuan,55+,Jawa Barat,2022-02-27,False
+CST0307,Perempuan,35-44,Jawa Timur,2020-12-24,False
+CST0308,Perempuan,25-34,Riau,2020-03-03,False
+CST0309,Laki-laki,45-54,Jawa Barat,2021-06-21,False
+CST0310,Laki-laki,25-34,Jawa Barat,2022-03-31,False
+CST0311,Perempuan,25-34,Jawa Tengah,2018-10-20,False
+CST0312,Laki-laki,25-34,Sulawesi Selatan,2021-11-05,False
+CST0313,Perempuan,45-54,Sumatera Selatan,2022-07-07,False
+CST0314,Laki-laki,18-24,Lampung,2021-05-26,True
+CST0315,Laki-laki,25-34,Sulawesi Selatan,2020-12-11,True
+CST0316,Laki-laki,35-44,Jawa Barat,2021-10-29,False
+CST0317,Laki-laki,35-44,DKI Jakarta,2022-08-21,True
+CST0318,Perempuan,25-34,Jawa Barat,2020-11-03,False
+CST0319,Perempuan,45-54,DKI Jakarta,2021-09-25,False
+CST0320,Laki-laki,45-54,Sumatera Utara,2022-04-12,True
+CST0321,Laki-laki,18-24,Banten,2021-01-17,True
+CST0322,Perempuan,25-34,DKI Jakarta,2023-09-20,False
+CST0323,Laki-laki,<18,Kalimantan Timur,2021-07-15,True
+CST0324,Perempuan,25-34,Jawa Barat,2021-03-07,False
+CST0325,Perempuan,25-34,Jawa Timur,2020-10-26,False
+CST0326,Perempuan,45-54,Banten,2018-08-30,False
+CST0327,Perempuan,35-44,Jawa Timur,2018-06-11,False
+CST0328,Perempuan,18-24,Jawa Timur,2020-09-05,False
+CST0329,Perempuan,18-24,DKI Jakarta,2019-06-02,False
+CST0330,Laki-laki,25-34,Jawa Timur,2020-06-16,False
+CST0331,Laki-laki,25-34,Sulawesi Selatan,2020-02-22,False
+CST0332,Laki-laki,18-24,Lampung,2021-03-25,False
+CST0333,Perempuan,45-54,Jawa Timur,2018-03-26,False
+CST0334,Perempuan,45-54,Jawa Timur,2022-10-02,False
+CST0335,Perempuan,25-34,Sumatera Utara,2020-10-30,False
+CST0336,Laki-laki,45-54,Riau,2018-05-18,False
+CST0337,Perempuan,25-34,Jawa Barat,2020-01-24,True
+CST0338,Perempuan,35-44,Jawa Timur,2019-12-14,False
+CST0339,Laki-laki,25-34,Bali,2019-08-03,False
+CST0340,Perempuan,18-24,Jawa Tengah,2019-07-08,False
+CST0341,Laki-laki,45-54,DKI Jakarta,2019-01-31,False
+CST0342,Perempuan,25-34,Jawa Tengah,2023-04-22,False
+CST0343,Laki-laki,35-44,DKI Jakarta,2022-08-14,False
+CST0344,Perempuan,25-34,Jawa Timur,2022-06-08,False
+CST0345,Perempuan,<18,Jawa Timur,2021-03-03,False
+CST0346,Perempuan,18-24,DI Yogyakarta,2021-08-25,False
+CST0347,Perempuan,25-34,Jawa Timur,2023-03-05,False
+CST0348,Perempuan,35-44,Jawa Barat,2020-03-20,False
+CST0349,Perempuan,25-34,Jawa Barat,2018-06-19,True
+CST0350,Perempuan,35-44,DI Yogyakarta,2020-01-10,False
+CST0351,Laki-laki,35-44,DKI Jakarta,2023-01-16,False
+CST0352,Perempuan,35-44,Jawa Timur,2019-04-02,False
+CST0353,Laki-laki,25-34,DKI Jakarta,2021-08-18,False
+CST0354,Laki-laki,45-54,Sulawesi Selatan,2023-09-25,True
+CST0355,Perempuan,25-34,Jawa Timur,2022-05-21,False
+CST0356,Perempuan,25-34,Jawa Barat,2021-10-15,False
+CST0357,Laki-laki,18-24,Jawa Barat,2021-07-08,False
+CST0358,Perempuan,18-24,Kalimantan Timur,2021-02-20,True
+CST0359,Perempuan,18-24,Jawa Tengah,2018-08-19,True
+CST0360,Perempuan,25-34,Sumatera Utara,2018-04-22,True
+CST0361,Laki-laki,18-24,Sumatera Selatan,2019-08-16,False
+CST0362,Perempuan,18-24,Sumatera Selatan,2021-05-23,False
+CST0363,Laki-laki,35-44,Jawa Barat,2023-03-03,True
+CST0364,Perempuan,25-34,Aceh,2021-01-04,True
+CST0365,Laki-laki,18-24,DKI Jakarta,2022-03-07,False
+CST0366,Laki-laki,18-24,Jawa Barat,2023-05-24,False
+CST0367,Perempuan,35-44,Sumatera Selatan,2020-08-09,False
+CST0368,Perempuan,18-24,Jawa Barat,2022-02-11,False
+CST0369,Laki-laki,25-34,Jawa Barat,2019-01-07,False
+CST0370,Laki-laki,25-34,Jawa Barat,2018-04-20,False
+CST0371,Perempuan,35-44,Jawa Tengah,2021-05-08,False
+CST0372,Laki-laki,25-34,Jawa Timur,2018-08-14,False
+CST0373,Perempuan,35-44,Sumatera Utara,2018-01-31,True
+CST0374,Laki-laki,18-24,Sumatera Selatan,2019-09-06,True
+CST0375,Laki-laki,18-24,Banten,2022-11-30,True
+CST0376,Laki-laki,18-24,DKI Jakarta,2018-04-09,False
+CST0377,Perempuan,18-24,Riau,2021-09-24,False
+CST0378,Laki-laki,18-24,Jawa Barat,2020-03-21,True
+CST0379,Laki-laki,18-24,DKI Jakarta,2022-12-26,False
+CST0380,Perempuan,25-34,DKI Jakarta,2020-03-24,False
+CST0381,Perempuan,35-44,Jawa Tengah,2022-12-27,True
+CST0382,Laki-laki,25-34,DKI Jakarta,2020-10-16,False
+CST0383,Perempuan,35-44,DKI Jakarta,2020-12-22,True
+CST0384,Perempuan,25-34,Jawa Barat,2020-07-10,False
+CST0385,Laki-laki,18-24,Jawa Barat,2021-11-11,False
+CST0386,Laki-laki,25-34,Jawa Tengah,2022-01-22,False
+CST0387,Perempuan,<18,Bali,2022-07-18,False
+CST0388,Perempuan,18-24,Sulawesi Selatan,2023-04-02,False
+CST0389,Perempuan,25-34,Jawa Barat,2020-03-07,True
+CST0390,Laki-laki,45-54,Jawa Barat,2023-05-12,False
+CST0391,Laki-laki,35-44,Aceh,2020-10-09,True
+CST0392,Perempuan,18-24,DKI Jakarta,2018-12-12,False
+CST0393,Laki-laki,35-44,DI Yogyakarta,2019-12-25,False
+CST0394,Perempuan,35-44,DKI Jakarta,2021-01-06,False
+CST0395,Perempuan,25-34,Riau,2021-10-20,False
+CST0396,Laki-laki,35-44,Jawa Barat,2020-11-03,False
+CST0397,Perempuan,25-34,Jawa Timur,2018-05-16,False
+CST0398,Perempuan,18-24,Sumatera Utara,2021-08-20,False
+CST0399,Perempuan,25-34,Jawa Tengah,2020-03-02,True
+CST0400,Laki-laki,25-34,Jawa Barat,2018-03-20,False
+CST0401,Laki-laki,25-34,Jawa Tengah,2022-11-14,True
+CST0402,Perempuan,25-34,Sumatera Utara,2019-12-06,False
+CST0403,Laki-laki,45-54,DKI Jakarta,2020-09-08,False
+CST0404,Perempuan,45-54,DKI Jakarta,2021-12-12,False
+CST0405,Laki-laki,45-54,Jawa Timur,2021-06-19,False
+CST0406,Perempuan,35-44,DKI Jakarta,2020-12-10,False
+CST0407,Laki-laki,45-54,Banten,2020-01-14,False
+CST0408,Perempuan,18-24,DKI Jakarta,2019-01-10,False
+CST0409,Laki-laki,18-24,Jawa Timur,2022-10-20,False
+CST0410,Perempuan,25-34,DKI Jakarta,2023-06-15,False
+CST0411,Laki-laki,35-44,Jawa Tengah,2021-08-27,False
+CST0412,Perempuan,25-34,DKI Jakarta,2019-08-15,False
+CST0413,Laki-laki,35-44,DKI Jakarta,2020-12-01,False
+CST0414,Perempuan,18-24,DKI Jakarta,2019-06-17,False
+CST0415,Perempuan,18-24,Aceh,2021-03-22,False
+CST0416,Laki-laki,35-44,DKI Jakarta,2021-08-28,False
+CST0417,Perempuan,18-24,Sumatera Utara,2021-08-10,False
+CST0418,Laki-laki,25-34,DKI Jakarta,2019-08-21,False
+CST0419,Perempuan,18-24,DKI Jakarta,2018-04-23,True
+CST0420,Perempuan,25-34,Jawa Timur,2021-02-09,False
+CST0421,Laki-laki,35-44,Jawa Timur,2021-04-13,False
+CST0422,Laki-laki,25-34,Aceh,2023-01-20,False
+CST0423,Laki-laki,25-34,Riau,2021-08-18,True
+CST0424,Perempuan,18-24,Sulawesi Selatan,2023-06-11,False
+CST0425,Laki-laki,35-44,Jawa Tengah,2022-03-20,False
+CST0426,Perempuan,25-34,Jawa Timur,2020-01-04,False
+CST0427,Perempuan,25-34,Jawa Barat,2023-06-09,False
+CST0428,Perempuan,35-44,Riau,2020-09-22,False
+CST0429,Laki-laki,18-24,Jawa Tengah,2018-09-10,False
+CST0430,Perempuan,45-54,Jawa Tengah,2018-05-04,False
+CST0431,Perempuan,25-34,Jawa Barat,2021-05-21,False
+CST0432,Perempuan,25-34,DKI Jakarta,2019-09-16,False
+CST0433,Laki-laki,18-24,Riau,2022-03-20,True
+CST0434,Laki-laki,45-54,Jawa Barat,2022-07-14,False
+CST0435,Laki-laki,35-44,Jawa Timur,2021-06-20,False
+CST0436,Perempuan,18-24,DKI Jakarta,2021-03-06,False
+CST0437,Laki-laki,25-34,Kalimantan Timur,2019-03-17,False
+CST0438,Perempuan,35-44,DKI Jakarta,2023-09-24,False
+CST0439,Laki-laki,35-44,Kalimantan Timur,2020-10-13,True
+CST0440,Perempuan,35-44,DKI Jakarta,2019-07-08,True
+CST0441,Perempuan,25-34,DI Yogyakarta,2020-03-19,False
+CST0442,Perempuan,35-44,Sumatera Utara,2020-08-28,False
+CST0443,Laki-laki,25-34,DKI Jakarta,2021-01-17,False
+CST0444,Laki-laki,18-24,Jawa Tengah,2023-01-08,False
+CST0445,Laki-laki,25-34,Jawa Barat,2021-08-07,False
+CST0446,Laki-laki,55+,DKI Jakarta,2021-06-28,False
+CST0447,Perempuan,25-34,Kalimantan Timur,2018-04-09,False
+CST0448,Perempuan,25-34,Jawa Timur,2022-01-19,False
+CST0449,Perempuan,35-44,Jawa Barat,2022-06-03,False
+CST0450,Laki-laki,25-34,DKI Jakarta,2018-10-28,True
+CST0451,Perempuan,35-44,Jawa Barat,2021-05-07,False
+CST0452,Perempuan,35-44,DI Yogyakarta,2022-08-10,True
+CST0453,Perempuan,18-24,Jawa Barat,2019-05-03,False
+CST0454,Laki-laki,55+,Aceh,2021-11-25,False
+CST0455,Perempuan,35-44,Riau,2020-10-01,False
+CST0456,Perempuan,45-54,DKI Jakarta,2019-04-22,False
+CST0457,Perempuan,25-34,DKI Jakarta,2021-02-19,False
+CST0458,Perempuan,35-44,DI Yogyakarta,2021-08-28,True
+CST0459,Laki-laki,18-24,Jawa Barat,2021-02-09,False
+CST0460,Laki-laki,25-34,DKI Jakarta,2022-09-02,False
+CST0461,Perempuan,45-54,Jawa Barat,2019-06-02,False
+CST0462,Perempuan,18-24,Jawa Tengah,2021-05-05,False
+CST0463,Laki-laki,18-24,Bali,2018-08-18,False
+CST0464,Perempuan,35-44,DKI Jakarta,2021-04-06,False
+CST0465,Perempuan,35-44,DKI Jakarta,2023-08-18,False
+CST0466,Perempuan,18-24,Lampung,2023-06-01,False
+CST0467,Laki-laki,35-44,Sulawesi Selatan,2021-10-15,False
+CST0468,Perempuan,35-44,Jawa Tengah,2023-03-03,False
+CST0469,Perempuan,25-34,Sulawesi Selatan,2020-12-08,False
+CST0470,Perempuan,35-44,Jawa Timur,2019-04-09,True
+CST0471,Perempuan,25-34,Sulawesi Selatan,2020-08-31,False
+CST0472,Perempuan,18-24,Jawa Barat,2021-03-27,False
+CST0473,Perempuan,18-24,Jawa Barat,2018-03-07,False
+CST0474,Laki-laki,25-34,Sumatera Utara,2023-06-20,False
+CST0475,Perempuan,25-34,Jawa Timur,2019-07-25,False
+CST0476,Perempuan,35-44,Papua,2018-11-04,False
+CST0477,Laki-laki,35-44,Jawa Barat,2020-02-22,False
+CST0478,Perempuan,25-34,Lampung,2018-05-01,True
+CST0479,Perempuan,35-44,Riau,2020-02-05,False
+CST0480,Perempuan,18-24,Jawa Barat,2020-02-12,False
+CST0481,Laki-laki,18-24,Bali,2020-09-13,False
+CST0482,Perempuan,45-54,Jawa Timur,2023-07-03,False
+CST0483,Laki-laki,18-24,Lampung,2019-06-24,False
+CST0484,Laki-laki,18-24,Jawa Timur,2023-08-12,False
+CST0485,Perempuan,35-44,Sumatera Utara,2019-08-03,True
+CST0486,Laki-laki,25-34,Jawa Timur,2022-07-22,False
+CST0487,Perempuan,45-54,Jawa Barat,2020-11-13,False
+CST0488,Laki-laki,18-24,DKI Jakarta,2019-05-21,False
+CST0489,Perempuan,<18,Jawa Timur,2023-03-26,False
+CST0490,Laki-laki,18-24,Sulawesi Selatan,2020-01-03,True
+CST0491,Perempuan,25-34,Jawa Tengah,2022-04-21,False
+CST0492,Perempuan,25-34,Banten,2019-05-29,False
+CST0493,Perempuan,25-34,Jawa Barat,2018-12-27,False
+CST0494,Laki-laki,45-54,Jawa Timur,2019-06-11,False
+CST0495,Laki-laki,45-54,DKI Jakarta,2018-10-06,False
+CST0496,Perempuan,18-24,Bali,2021-10-04,True
+CST0497,Laki-laki,25-34,Papua,2023-05-01,False
+CST0498,Perempuan,25-34,Jawa Timur,2021-12-15,False
+CST0499,Perempuan,45-54,DKI Jakarta,2018-10-17,True
+CST0500,Laki-laki,55+,DKI Jakarta,2023-08-28,False
+CST0501,Perempuan,18-24,Banten,2018-03-05,False
+CST0502,Perempuan,35-44,Jawa Tengah,2018-11-26,False
+CST0503,Laki-laki,25-34,Sulawesi Selatan,2023-03-09,False
+CST0504,Laki-laki,<18,Jawa Barat,2020-02-02,False
+CST0505,Laki-laki,<18,Sulawesi Selatan,2023-05-18,True
+CST0506,Perempuan,25-34,Banten,2018-05-21,False
+CST0507,Perempuan,25-34,Jawa Barat,2021-08-24,False
+CST0508,Laki-laki,<18,Jawa Tengah,2019-03-20,False
+CST0509,Laki-laki,35-44,DKI Jakarta,2022-02-07,False
+CST0510,Perempuan,18-24,Jawa Timur,2021-06-22,True
+CST0511,Perempuan,25-34,DI Yogyakarta,2019-03-26,False
+CST0512,Laki-laki,18-24,Jawa Timur,2022-12-31,False
+CST0513,Laki-laki,18-24,Kalimantan Timur,2018-12-17,False
+CST0514,Laki-laki,25-34,Jawa Tengah,2019-08-22,False
+CST0515,Perempuan,18-24,DKI Jakarta,2019-12-12,True
+CST0516,Perempuan,25-34,Jawa Tengah,2020-05-19,True
+CST0517,Laki-laki,18-24,Jawa Timur,2023-06-07,True
+CST0518,Perempuan,25-34,Jawa Barat,2021-03-30,False
+CST0519,Perempuan,18-24,DKI Jakarta,2019-01-28,True
+CST0520,Perempuan,35-44,Jawa Timur,2020-04-21,True
+CST0521,Laki-laki,35-44,DKI Jakarta,2023-09-29,False
+CST0522,Perempuan,18-24,DKI Jakarta,2021-08-11,False
+CST0523,Perempuan,25-34,Jawa Timur,2020-11-01,False
+CST0524,Perempuan,18-24,Jawa Barat,2021-09-20,True
+CST0525,Laki-laki,25-34,Lampung,2020-09-17,False
+CST0526,Laki-laki,18-24,Jawa Barat,2020-11-04,True
+CST0527,Laki-laki,25-34,Sulawesi Selatan,2018-01-28,False
+CST0528,Perempuan,25-34,Jawa Tengah,2019-01-23,False
+CST0529,Laki-laki,45-54,Sumatera Utara,2021-08-08,False
+CST0530,Perempuan,25-34,Jawa Barat,2020-04-12,True
+CST0531,Laki-laki,25-34,Riau,2018-09-07,False
+CST0532,Laki-laki,25-34,Jawa Tengah,2023-07-21,False
+CST0533,Perempuan,45-54,Kalimantan Timur,2022-03-09,False
+CST0534,Laki-laki,35-44,Jawa Barat,2018-04-08,False
+CST0535,Laki-laki,18-24,DKI Jakarta,2023-01-13,False
+CST0536,Laki-laki,35-44,Banten,2021-09-22,False
+CST0537,Perempuan,25-34,DKI Jakarta,2020-11-28,False
+CST0538,Perempuan,35-44,Jawa Timur,2021-08-16,False
+CST0539,Laki-laki,35-44,DKI Jakarta,2020-06-10,False
+CST0540,Perempuan,18-24,Jawa Tengah,2022-02-01,False
+CST0541,Laki-laki,35-44,Papua,2021-07-29,True
+CST0542,Laki-laki,18-24,Jawa Timur,2021-04-02,False
+CST0543,Laki-laki,18-24,Bali,2019-03-29,True
+CST0544,Perempuan,18-24,Jawa Timur,2018-04-07,False
+CST0545,Laki-laki,35-44,Jawa Timur,2018-09-19,False
+CST0546,Laki-laki,18-24,Riau,2022-11-29,False
+CST0547,Laki-laki,<18,DI Yogyakarta,2018-11-21,False
+CST0548,Laki-laki,35-44,Sulawesi Selatan,2020-09-12,False
+CST0549,Perempuan,18-24,Jawa Barat,2019-11-18,False
+CST0550,Laki-laki,18-24,Jawa Tengah,2022-10-06,False
+CST0551,Laki-laki,18-24,Jawa Barat,2023-02-04,False
+CST0552,Perempuan,25-34,Jawa Timur,2020-04-15,True
+CST0553,Laki-laki,25-34,Jawa Timur,2018-02-28,False
+CST0554,Perempuan,18-24,Kalimantan Timur,2022-03-02,False
+CST0555,Perempuan,55+,Sumatera Selatan,2021-10-28,False
+CST0556,Laki-laki,35-44,Jawa Timur,2022-08-04,False
+CST0557,Perempuan,25-34,DKI Jakarta,2018-08-24,False
+CST0558,Laki-laki,25-34,DI Yogyakarta,2018-08-06,False
+CST0559,Perempuan,25-34,DKI Jakarta,2022-03-31,False
+CST0560,Perempuan,25-34,Jawa Tengah,2023-01-12,False
+CST0561,Laki-laki,18-24,DKI Jakarta,2021-11-30,True
+CST0562,Perempuan,18-24,Jawa Barat,2019-08-12,False
+CST0563,Perempuan,35-44,Papua,2022-07-30,False
+CST0564,Perempuan,18-24,DKI Jakarta,2020-07-05,False
+CST0565,Perempuan,25-34,Jawa Timur,2022-02-01,False
+CST0566,Laki-laki,45-54,Jawa Barat,2020-07-06,True
+CST0567,Laki-laki,35-44,Sumatera Selatan,2021-02-07,False
+CST0568,Laki-laki,25-34,DI Yogyakarta,2023-01-11,False
+CST0569,Perempuan,35-44,Jawa Barat,2023-03-21,False
+CST0570,Laki-laki,<18,DKI Jakarta,2019-12-03,False
+CST0571,Perempuan,35-44,Jawa Tengah,2021-08-14,False
+CST0572,Laki-laki,25-34,Jawa Barat,2022-03-09,False
+CST0573,Laki-laki,35-44,Banten,2021-05-06,True
+CST0574,Laki-laki,55+,DKI Jakarta,2020-11-21,True
+CST0575,Perempuan,45-54,DKI Jakarta,2019-10-10,False
+CST0576,Perempuan,45-54,Banten,2020-01-30,False
+CST0577,Perempuan,25-34,DKI Jakarta,2021-09-19,False
+CST0578,Laki-laki,25-34,Kalimantan Timur,2022-11-05,False
+CST0579,Perempuan,25-34,DKI Jakarta,2020-08-06,False
+CST0580,Laki-laki,35-44,DKI Jakarta,2023-09-23,False
+CST0581,Perempuan,45-54,Papua,2023-09-11,True
+CST0582,Perempuan,18-24,Jawa Timur,2022-11-02,False
+CST0583,Laki-laki,45-54,Sumatera Utara,2018-01-28,False
+CST0584,Perempuan,35-44,DKI Jakarta,2018-06-09,True
+CST0585,Perempuan,55+,Jawa Tengah,2021-05-15,True
+CST0586,Laki-laki,45-54,Sumatera Utara,2018-01-18,False
+CST0587,Perempuan,18-24,Jawa Barat,2021-01-31,True
+CST0588,Perempuan,18-24,Bali,2020-06-22,True
+CST0589,Laki-laki,18-24,Jawa Tengah,2020-01-25,False
+CST0590,Laki-laki,18-24,Jawa Barat,2022-04-20,True
+CST0591,Perempuan,25-34,Jawa Tengah,2020-04-16,False
+CST0592,Perempuan,35-44,Jawa Tengah,2020-06-12,True
+CST0593,Laki-laki,45-54,DKI Jakarta,2021-12-02,False
+CST0594,Perempuan,25-34,Jawa Timur,2018-01-17,False
+CST0595,Perempuan,<18,Jawa Barat,2019-10-14,False
+CST0596,Perempuan,18-24,Jawa Timur,2022-08-07,False
+CST0597,Perempuan,18-24,Sulawesi Selatan,2018-09-17,True
+CST0598,Perempuan,25-34,Jawa Timur,2022-10-19,False
+CST0599,Laki-laki,25-34,Riau,2022-06-16,True
+CST0600,Laki-laki,18-24,Jawa Barat,2023-08-10,True
+CST0601,Laki-laki,25-34,Jawa Timur,2023-02-10,False
+CST0602,Perempuan,18-24,Sulawesi Selatan,2018-07-24,False
+CST0603,Perempuan,25-34,Jawa Tengah,2021-03-22,False
+CST0604,Laki-laki,25-34,Jawa Tengah,2020-03-02,True
+CST0605,Laki-laki,25-34,DKI Jakarta,2021-02-14,False
+CST0606,Perempuan,25-34,Jawa Barat,2021-01-10,True
+CST0607,Laki-laki,55+,Jawa Barat,2023-02-01,False
+CST0608,Perempuan,18-24,Papua,2020-12-26,False
+CST0609,Perempuan,25-34,Jawa Barat,2022-05-27,False
+CST0610,Perempuan,35-44,DI Yogyakarta,2023-01-14,False
+CST0611,Laki-laki,25-34,Banten,2020-09-05,False
+CST0612,Laki-laki,45-54,Jawa Barat,2018-03-08,False
+CST0613,Perempuan,25-34,Jawa Tengah,2019-11-15,False
+CST0614,Perempuan,25-34,Kalimantan Timur,2021-07-02,False
+CST0615,Laki-laki,18-24,DI Yogyakarta,2018-03-04,False
+CST0616,Laki-laki,25-34,DKI Jakarta,2020-03-24,False
+CST0617,Perempuan,18-24,Jawa Barat,2019-02-07,False
+CST0618,Perempuan,18-24,Jawa Barat,2023-06-26,True
+CST0619,Perempuan,25-34,DKI Jakarta,2021-09-14,False
+CST0620,Perempuan,25-34,Jawa Tengah,2018-03-12,False
+CST0621,Laki-laki,18-24,Kalimantan Timur,2020-12-22,False
+CST0622,Laki-laki,35-44,Jawa Barat,2018-09-02,True
+CST0623,Perempuan,25-34,Sumatera Utara,2019-01-28,True
+CST0624,Perempuan,18-24,Jawa Tengah,2020-02-11,False
+CST0625,Laki-laki,25-34,Jawa Barat,2022-07-28,False
+CST0626,Laki-laki,35-44,DKI Jakarta,2022-06-06,False
+CST0627,Perempuan,25-34,Sumatera Utara,2022-04-06,True
+CST0628,Laki-laki,25-34,Kalimantan Timur,2021-02-25,False
+CST0629,Laki-laki,25-34,Banten,2021-05-03,False
+CST0630,Perempuan,25-34,DKI Jakarta,2021-05-02,True
+CST0631,Perempuan,45-54,DKI Jakarta,2018-09-04,False
+CST0632,Perempuan,35-44,DKI Jakarta,2023-08-05,False
+CST0633,Laki-laki,18-24,Jawa Tengah,2019-12-07,False
+CST0634,Perempuan,25-34,Sulawesi Selatan,2018-09-11,False
+CST0635,Perempuan,45-54,DKI Jakarta,2018-10-10,False
+CST0636,Perempuan,18-24,Kalimantan Timur,2019-02-27,False
+CST0637,Perempuan,55+,Jawa Tengah,2023-07-15,False
+CST0638,Laki-laki,45-54,Banten,2018-02-05,False
+CST0639,Laki-laki,18-24,Papua,2019-06-15,False
+CST0640,Laki-laki,45-54,DKI Jakarta,2018-04-01,False
+CST0641,Laki-laki,25-34,Sumatera Selatan,2023-04-25,False
+CST0642,Perempuan,35-44,DKI Jakarta,2023-04-27,False
+CST0643,Perempuan,25-34,Jawa Barat,2021-05-25,False
+CST0644,Perempuan,25-34,Kalimantan Timur,2022-10-25,False
+CST0645,Perempuan,25-34,Sumatera Selatan,2018-04-08,True
+CST0646,Laki-laki,35-44,Jawa Timur,2022-01-19,False
+CST0647,Laki-laki,18-24,Jawa Tengah,2019-06-15,False
+CST0648,Laki-laki,25-34,Sumatera Utara,2023-01-07,True
+CST0649,Laki-laki,18-24,Kalimantan Timur,2020-11-17,False
+CST0650,Laki-laki,25-34,DKI Jakarta,2021-09-09,False
+CST0651,Perempuan,25-34,Bali,2018-03-21,False
+CST0652,Perempuan,25-34,Jawa Timur,2022-01-21,False
+CST0653,Laki-laki,25-34,Jawa Timur,2019-09-06,False
+CST0654,Laki-laki,18-24,Jawa Timur,2022-11-08,True
+CST0655,Perempuan,18-24,Jawa Timur,2022-01-20,False
+CST0656,Laki-laki,18-24,Riau,2019-02-27,True
+CST0657,Perempuan,25-34,Jawa Tengah,2021-01-28,True
+CST0658,Perempuan,55+,Aceh,2023-07-28,True
+CST0659,Perempuan,18-24,DKI Jakarta,2021-11-04,True
+CST0660,Laki-laki,45-54,Sumatera Utara,2018-11-28,False
+CST0661,Perempuan,35-44,Bali,2019-10-15,False
+CST0662,Perempuan,25-34,Banten,2020-01-10,False
+CST0663,Perempuan,25-34,Jawa Tengah,2021-01-17,False
+CST0664,Perempuan,35-44,Jawa Tengah,2022-06-16,False
+CST0665,Laki-laki,18-24,DI Yogyakarta,2019-05-26,False
+CST0666,Perempuan,25-34,Bali,2018-02-11,False
+CST0667,Perempuan,35-44,DKI Jakarta,2020-06-03,False
+CST0668,Perempuan,25-34,Kalimantan Timur,2023-05-04,False
+CST0669,Perempuan,35-44,Jawa Timur,2019-02-06,True
+CST0670,Perempuan,18-24,Jawa Barat,2021-02-08,False
+CST0671,Laki-laki,35-44,DI Yogyakarta,2021-05-22,False
+CST0672,Perempuan,25-34,Jawa Timur,2022-11-02,False
+CST0673,Perempuan,25-34,Bali,2023-01-16,False
+CST0674,Perempuan,25-34,Jawa Barat,2019-05-21,False
+CST0675,Perempuan,25-34,DKI Jakarta,2021-02-18,True
+CST0676,Laki-laki,45-54,Jawa Timur,2023-01-16,False
+CST0677,Perempuan,25-34,DKI Jakarta,2019-12-21,False
+CST0678,Laki-laki,35-44,Sulawesi Selatan,2021-10-26,False
+CST0679,Laki-laki,25-34,Jawa Barat,2018-09-14,False
+CST0680,Perempuan,18-24,Jawa Timur,2022-09-17,False
+CST0681,Laki-laki,18-24,DKI Jakarta,2022-12-27,False
+CST0682,Perempuan,18-24,Jawa Barat,2020-08-11,False
+CST0683,Laki-laki,25-34,Sulawesi Selatan,2020-12-07,False
+CST0684,Laki-laki,25-34,DKI Jakarta,2022-06-11,True
+CST0685,Perempuan,35-44,Banten,2020-06-15,False
+CST0686,Perempuan,35-44,Lampung,2023-08-29,False
+CST0687,Perempuan,18-24,Banten,2020-12-05,True
+CST0688,Perempuan,18-24,Bali,2019-03-27,False
+CST0689,Perempuan,18-24,DKI Jakarta,2020-06-16,False
+CST0690,Laki-laki,25-34,Jawa Barat,2020-12-15,False
+CST0691,Laki-laki,18-24,Sumatera Selatan,2020-01-11,False
+CST0692,Laki-laki,18-24,Sumatera Utara,2018-03-23,False
+CST0693,Perempuan,45-54,Banten,2020-01-07,False
+CST0694,Perempuan,35-44,Banten,2018-03-20,False
+CST0695,Laki-laki,18-24,Jawa Timur,2022-08-13,False
+CST0696,Perempuan,25-34,DKI Jakarta,2021-08-27,True
+CST0697,Perempuan,25-34,Sulawesi Selatan,2020-09-23,False
+CST0698,Laki-laki,35-44,Banten,2021-09-01,False
+CST0699,Laki-laki,25-34,Jawa Timur,2023-06-26,False
+CST0700,Perempuan,18-24,Sumatera Selatan,2022-08-19,False
+CST0701,Perempuan,35-44,Jawa Barat,2021-03-25,False
+CST0702,Perempuan,25-34,Jawa Barat,2022-10-04,False
+CST0703,Laki-laki,18-24,DI Yogyakarta,2020-05-02,False
+CST0704,Perempuan,25-34,Bali,2019-04-07,False
+CST0705,Laki-laki,25-34,Jawa Timur,2018-04-27,False
+CST0706,Laki-laki,25-34,DKI Jakarta,2022-08-17,False
+CST0707,Perempuan,18-24,DKI Jakarta,2022-07-13,True
+CST0708,Laki-laki,25-34,Banten,2022-10-01,True
+CST0709,Perempuan,<18,Jawa Barat,2023-04-21,True
+CST0710,Laki-laki,35-44,Kalimantan Timur,2019-04-11,False
+CST0711,Perempuan,18-24,Riau,2022-12-04,False
+CST0712,Perempuan,18-24,Bali,2019-10-22,False
+CST0713,Laki-laki,25-34,Jawa Barat,2022-09-11,False
+CST0714,Perempuan,35-44,Sulawesi Selatan,2020-03-05,False
+CST0715,Laki-laki,35-44,Jawa Barat,2022-05-06,False
+CST0716,Perempuan,25-34,DKI Jakarta,2019-08-10,False
+CST0717,Laki-laki,18-24,DKI Jakarta,2019-09-27,False
+CST0718,Laki-laki,35-44,Jawa Barat,2021-06-28,False
+CST0719,Laki-laki,35-44,Sumatera Selatan,2021-02-27,False
+CST0720,Laki-laki,18-24,Jawa Barat,2018-12-24,False
+CST0721,Perempuan,45-54,DKI Jakarta,2021-12-02,False
+CST0722,Laki-laki,18-24,Aceh,2023-02-28,False
+CST0723,Laki-laki,55+,DKI Jakarta,2022-02-27,True
+CST0724,Perempuan,45-54,Sulawesi Selatan,2019-09-14,False
+CST0725,Laki-laki,35-44,Jawa Barat,2019-04-27,False
+CST0726,Perempuan,45-54,DKI Jakarta,2020-09-06,False
+CST0727,Perempuan,35-44,Lampung,2023-02-17,False
+CST0728,Perempuan,18-24,DKI Jakarta,2020-09-04,False
+CST0729,Perempuan,25-34,Jawa Tengah,2022-03-18,False
+CST0730,Perempuan,18-24,Jawa Barat,2021-08-13,False
+CST0731,Laki-laki,25-34,DKI Jakarta,2022-09-01,False
+CST0732,Perempuan,35-44,DKI Jakarta,2023-06-18,False
+CST0733,Perempuan,25-34,DKI Jakarta,2023-09-02,True
+CST0734,Perempuan,25-34,DKI Jakarta,2020-03-16,False
+CST0735,Perempuan,25-34,Sulawesi Selatan,2020-04-14,False
+CST0736,Perempuan,45-54,Jawa Timur,2020-06-26,True
+CST0737,Perempuan,18-24,Jawa Barat,2020-05-04,False
+CST0738,Perempuan,25-34,Jawa Timur,2020-07-04,False
+CST0739,Perempuan,18-24,Lampung,2020-04-22,True
+CST0740,Perempuan,35-44,Lampung,2018-05-12,True
+CST0741,Laki-laki,18-24,Sumatera Utara,2021-01-21,False
+CST0742,Perempuan,35-44,DI Yogyakarta,2020-05-10,False
+CST0743,Perempuan,18-24,Jawa Barat,2018-10-21,False
+CST0744,Laki-laki,18-24,Jawa Barat,2020-09-26,True
+CST0745,Laki-laki,45-54,Jawa Tengah,2021-06-14,False
+CST0746,Perempuan,<18,Jawa Tengah,2018-10-14,False
+CST0747,Laki-laki,25-34,Jawa Timur,2019-03-26,False
+CST0748,Laki-laki,<18,Jawa Timur,2021-04-22,False
+CST0749,Perempuan,25-34,Papua,2022-11-14,True
+CST0750,Laki-laki,25-34,Bali,2023-05-24,False
+CST0751,Perempuan,25-34,Jawa Timur,2019-04-21,True
+CST0752,Laki-laki,18-24,Sumatera Utara,2018-09-10,False
+CST0753,Laki-laki,25-34,Jawa Barat,2021-11-20,False
+CST0754,Perempuan,35-44,DKI Jakarta,2021-05-20,False
+CST0755,Perempuan,35-44,Jawa Barat,2020-09-26,False
+CST0756,Laki-laki,25-34,Jawa Timur,2018-01-21,False
+CST0757,Laki-laki,25-34,DKI Jakarta,2018-11-12,False
+CST0758,Perempuan,18-24,Bali,2022-01-01,False
+CST0759,Laki-laki,18-24,Jawa Barat,2021-12-17,False
+CST0760,Laki-laki,18-24,Jawa Tengah,2021-06-10,False
+CST0761,Laki-laki,18-24,DKI Jakarta,2020-08-17,True
+CST0762,Perempuan,18-24,DKI Jakarta,2023-04-30,True
+CST0763,Perempuan,25-34,DI Yogyakarta,2020-04-18,False
+CST0764,Perempuan,25-34,Jawa Tengah,2020-08-25,True
+CST0765,Perempuan,45-54,Aceh,2023-01-28,False
+CST0766,Perempuan,18-24,Papua,2019-08-23,True
+CST0767,Perempuan,25-34,Jawa Barat,2020-03-02,False
+CST0768,Perempuan,35-44,Jawa Barat,2018-02-09,False
+CST0769,Laki-laki,25-34,Kalimantan Timur,2019-10-10,True
+CST0770,Perempuan,18-24,Papua,2018-07-01,False
+CST0771,Perempuan,18-24,Jawa Tengah,2018-09-22,False
+CST0772,Perempuan,18-24,Bali,2020-05-12,False
+CST0773,Laki-laki,18-24,Sulawesi Selatan,2019-03-08,False
+CST0774,Laki-laki,35-44,Jawa Barat,2021-05-04,False
+CST0775,Perempuan,18-24,Jawa Tengah,2019-05-24,True
+CST0776,Perempuan,18-24,Kalimantan Timur,2019-03-23,True
+CST0777,Perempuan,35-44,Banten,2019-06-12,True
+CST0778,Laki-laki,35-44,DKI Jakarta,2022-10-20,False
+CST0779,Perempuan,25-34,Jawa Barat,2022-06-17,False
+CST0780,Perempuan,35-44,DKI Jakarta,2021-03-08,True
+CST0781,Perempuan,25-34,Jawa Barat,2019-10-31,False
+CST0782,Perempuan,18-24,Sumatera Selatan,2020-04-26,False
+CST0783,Perempuan,25-34,DKI Jakarta,2022-11-06,False
+CST0784,Perempuan,25-34,DKI Jakarta,2022-12-31,False
+CST0785,Perempuan,45-54,Jawa Barat,2019-03-22,False
+CST0786,Perempuan,18-24,Jawa Tengah,2020-10-22,False
+CST0787,Laki-laki,25-34,Jawa Tengah,2022-11-07,False
+CST0788,Laki-laki,25-34,DKI Jakarta,2021-09-21,False
+CST0789,Perempuan,25-34,DKI Jakarta,2018-01-19,False
+CST0790,Perempuan,<18,Jawa Barat,2023-07-11,False
+CST0791,Perempuan,25-34,Jawa Timur,2019-07-15,False
+CST0792,Perempuan,35-44,Jawa Barat,2019-04-17,False
+CST0793,Laki-laki,25-34,Riau,2018-01-28,False
+CST0794,Perempuan,25-34,Jawa Timur,2019-07-14,False
+CST0795,Perempuan,18-24,DKI Jakarta,2019-04-03,False
+CST0796,Laki-laki,18-24,Sumatera Utara,2020-08-02,False
+CST0797,Laki-laki,25-34,Jawa Barat,2021-04-14,False
+CST0798,Perempuan,35-44,Banten,2020-09-10,False
+CST0799,Laki-laki,55+,Jawa Barat,2020-05-17,False
+CST0800,Perempuan,25-34,Jawa Tengah,2023-09-08,False
+CST0801,Laki-laki,25-34,Sulawesi Selatan,2023-06-03,False
+CST0802,Perempuan,35-44,Lampung,2020-04-05,False
+CST0803,Perempuan,25-34,Jawa Barat,2020-03-26,False
+CST0804,Perempuan,25-34,Jawa Barat,2020-09-29,False
+CST0805,Laki-laki,18-24,Jawa Timur,2022-03-23,True
+CST0806,Perempuan,35-44,Lampung,2018-04-19,False
+CST0807,Laki-laki,25-34,Sumatera Selatan,2021-05-14,True
+CST0808,Laki-laki,35-44,DKI Jakarta,2023-05-16,False
+CST0809,Perempuan,35-44,DKI Jakarta,2023-05-18,False
+CST0810,Perempuan,18-24,Jawa Timur,2020-07-10,False
+CST0811,Perempuan,35-44,DKI Jakarta,2021-12-01,True
+CST0812,Laki-laki,35-44,Jawa Barat,2022-03-13,False
+CST0813,Laki-laki,25-34,DKI Jakarta,2023-03-08,False
+CST0814,Laki-laki,18-24,Banten,2021-11-22,True
+CST0815,Perempuan,<18,Riau,2021-05-07,False
+CST0816,Perempuan,25-34,Papua,2019-01-26,True
+CST0817,Perempuan,25-34,Jawa Barat,2022-07-31,False
+CST0818,Perempuan,25-34,Jawa Tengah,2023-02-13,False
+CST0819,Laki-laki,18-24,Kalimantan Timur,2022-03-02,False
+CST0820,Laki-laki,35-44,DKI Jakarta,2021-04-10,False
+CST0821,Laki-laki,18-24,Banten,2020-05-07,False
+CST0822,Perempuan,18-24,Jawa Timur,2021-04-24,False
+CST0823,Laki-laki,25-34,DKI Jakarta,2022-02-25,False
+CST0824,Perempuan,25-34,Jawa Timur,2022-07-09,True
+CST0825,Laki-laki,18-24,DKI Jakarta,2021-02-27,False
+CST0826,Perempuan,18-24,Banten,2020-04-22,False
+CST0827,Perempuan,18-24,Jawa Barat,2021-01-09,True
+CST0828,Perempuan,35-44,Jawa Barat,2022-12-31,True
+CST0829,Perempuan,35-44,DKI Jakarta,2022-08-10,True
+CST0830,Perempuan,25-34,DI Yogyakarta,2018-10-22,False
+CST0831,Laki-laki,35-44,Jawa Timur,2023-06-25,False
+CST0832,Perempuan,35-44,Jawa Tengah,2019-10-07,False
+CST0833,Perempuan,18-24,Jawa Tengah,2020-07-13,False
+CST0834,Laki-laki,55+,Jawa Timur,2022-07-06,False
+CST0835,Laki-laki,35-44,DKI Jakarta,2018-04-21,False
+CST0836,Perempuan,18-24,Sumatera Utara,2019-08-07,False
+CST0837,Perempuan,18-24,DKI Jakarta,2022-01-26,False
+CST0838,Perempuan,18-24,DKI Jakarta,2020-02-08,False
+CST0839,Perempuan,18-24,Sumatera Utara,2021-03-25,False
+CST0840,Laki-laki,35-44,DKI Jakarta,2022-07-07,True
+CST0841,Laki-laki,25-34,Jawa Barat,2018-04-16,False
+CST0842,Perempuan,35-44,Jawa Timur,2022-09-19,False
+CST0843,Laki-laki,35-44,Jawa Timur,2022-08-22,False
+CST0844,Perempuan,25-34,Sumatera Utara,2022-09-30,False
+CST0845,Perempuan,35-44,Jawa Tengah,2019-01-17,False
+CST0846,Laki-laki,<18,Banten,2018-09-18,False
+CST0847,Perempuan,25-34,Sumatera Utara,2022-12-28,False
+CST0848,Laki-laki,25-34,Jawa Barat,2021-08-09,False
+CST0849,Perempuan,<18,Jawa Barat,2021-09-20,False
+CST0850,Laki-laki,18-24,Jawa Timur,2020-03-30,False
+CST0851,Perempuan,35-44,Jawa Barat,2019-12-10,False
+CST0852,Laki-laki,35-44,Papua,2020-06-25,False
+CST0853,Perempuan,18-24,Bali,2019-10-25,True
+CST0854,Perempuan,35-44,DKI Jakarta,2021-08-12,True
+CST0855,Laki-laki,35-44,DKI Jakarta,2019-04-08,False
+CST0856,Perempuan,18-24,DKI Jakarta,2019-08-08,True
+CST0857,Laki-laki,18-24,Jawa Barat,2020-07-31,False
+CST0858,Perempuan,45-54,DKI Jakarta,2018-06-07,False
+CST0859,Laki-laki,25-34,Jawa Tengah,2023-01-25,False
+CST0860,Perempuan,18-24,Kalimantan Timur,2021-08-19,True
+CST0861,Laki-laki,25-34,Sumatera Utara,2021-10-13,False
+CST0862,Perempuan,35-44,DKI Jakarta,2019-12-05,False
+CST0863,Laki-laki,18-24,Jawa Barat,2019-10-10,False
+CST0864,Perempuan,18-24,Jawa Timur,2018-05-26,False
+CST0865,Laki-laki,18-24,Bali,2021-10-07,False
+CST0866,Perempuan,55+,Kalimantan Timur,2022-12-29,False
+CST0867,Perempuan,18-24,Sumatera Selatan,2018-09-02,False
+CST0868,Laki-laki,25-34,Jawa Timur,2022-05-03,False
+CST0869,Perempuan,45-54,Banten,2020-05-17,False
+CST0870,Laki-laki,18-24,DKI Jakarta,2019-04-25,True
+CST0871,Laki-laki,55+,Jawa Tengah,2023-04-20,False
+CST0872,Perempuan,45-54,Jawa Barat,2023-05-20,True
+CST0873,Perempuan,45-54,Jawa Timur,2022-07-20,False
+CST0874,Perempuan,18-24,Banten,2018-03-29,False
+CST0875,Laki-laki,25-34,Jawa Barat,2021-05-25,True
+CST0876,Laki-laki,35-44,DKI Jakarta,2019-07-27,False
+CST0877,Laki-laki,55+,DKI Jakarta,2020-03-24,False
+CST0878,Perempuan,18-24,DKI Jakarta,2018-06-28,False
+CST0879,Perempuan,35-44,DKI Jakarta,2022-09-22,True
+CST0880,Perempuan,25-34,DKI Jakarta,2018-06-12,False
+CST0881,Laki-laki,18-24,Jawa Barat,2020-10-02,True
+CST0882,Laki-laki,25-34,Jawa Barat,2018-07-22,False
+CST0883,Laki-laki,35-44,Papua,2018-02-16,False
+CST0884,Laki-laki,25-34,Jawa Barat,2019-04-08,False
+CST0885,Laki-laki,25-34,DKI Jakarta,2019-02-12,True
+CST0886,Perempuan,55+,Jawa Tengah,2021-05-02,False
+CST0887,Perempuan,25-34,Kalimantan Timur,2020-07-18,False
+CST0888,Perempuan,25-34,Banten,2018-11-13,False
+CST0889,Perempuan,25-34,Jawa Barat,2022-02-11,True
+CST0890,Laki-laki,25-34,Jawa Tengah,2019-02-25,False
+CST0891,Perempuan,35-44,Sumatera Utara,2021-07-16,True
+CST0892,Laki-laki,45-54,Sumatera Utara,2022-10-01,False
+CST0893,Perempuan,25-34,Banten,2022-10-26,False
+CST0894,Perempuan,35-44,DI Yogyakarta,2018-09-20,False
+CST0895,Laki-laki,18-24,DI Yogyakarta,2021-12-20,False
+CST0896,Perempuan,18-24,Jawa Tengah,2022-09-12,False
+CST0897,Laki-laki,25-34,Jawa Timur,2019-03-04,False
+CST0898,Perempuan,<18,Banten,2019-02-01,False
+CST0899,Perempuan,18-24,Bali,2021-05-24,False
+CST0900,Laki-laki,25-34,DKI Jakarta,2020-03-06,False
+CST0901,Perempuan,<18,Papua,2018-04-17,False
+CST0902,Perempuan,18-24,DKI Jakarta,2018-04-08,True
+CST0903,Perempuan,25-34,Jawa Timur,2023-03-19,False
+CST0904,Laki-laki,25-34,DI Yogyakarta,2021-07-04,True
+CST0905,Perempuan,45-54,Jawa Barat,2018-02-12,False
+CST0906,Laki-laki,25-34,Jawa Timur,2022-04-27,False
+CST0907,Laki-laki,25-34,DKI Jakarta,2018-04-05,False
+CST0908,Laki-laki,45-54,Jawa Barat,2023-05-24,False
+CST0909,Laki-laki,35-44,DKI Jakarta,2022-11-25,False
+CST0910,Laki-laki,18-24,Jawa Barat,2018-07-07,True
+CST0911,Perempuan,18-24,Jawa Barat,2019-01-20,False
+CST0912,Laki-laki,35-44,Papua,2020-03-29,False
+CST0913,Laki-laki,25-34,Papua,2021-02-22,False
+CST0914,Laki-laki,35-44,DKI Jakarta,2022-08-24,True
+CST0915,Perempuan,35-44,Sumatera Utara,2018-08-14,False
+CST0916,Perempuan,25-34,DKI Jakarta,2022-08-08,False
+CST0917,Laki-laki,55+,DKI Jakarta,2023-03-13,False
+CST0918,Laki-laki,25-34,DKI Jakarta,2019-06-02,False
+CST0919,Laki-laki,18-24,Aceh,2022-09-29,True
+CST0920,Laki-laki,35-44,Riau,2018-10-23,False
+CST0921,Laki-laki,18-24,DKI Jakarta,2019-02-18,False
+CST0922,Perempuan,35-44,DKI Jakarta,2023-02-04,False
+CST0923,Laki-laki,55+,Jawa Barat,2023-06-19,True
+CST0924,Perempuan,35-44,Jawa Timur,2023-07-22,False
+CST0925,Laki-laki,25-34,Jawa Tengah,2018-01-04,False
+CST0926,Perempuan,25-34,Jawa Barat,2018-06-27,False
+CST0927,Perempuan,25-34,Sulawesi Selatan,2020-01-16,False
+CST0928,Perempuan,25-34,Jawa Barat,2018-09-16,True
+CST0929,Laki-laki,25-34,Lampung,2019-10-14,False
+CST0930,Laki-laki,35-44,Banten,2022-12-24,False
+CST0931,Laki-laki,35-44,Jawa Timur,2021-10-18,False
+CST0932,Perempuan,18-24,Sulawesi Selatan,2021-07-20,False
+CST0933,Perempuan,25-34,Bali,2018-10-17,False
+CST0934,Perempuan,35-44,Jawa Barat,2020-03-13,False
+CST0935,Perempuan,25-34,Jawa Barat,2023-07-15,False
+CST0936,Laki-laki,25-34,Riau,2018-08-22,False
+CST0937,Perempuan,35-44,DKI Jakarta,2019-02-12,False
+CST0938,Laki-laki,35-44,DKI Jakarta,2019-11-25,False
+CST0939,Laki-laki,25-34,Jawa Timur,2021-03-15,False
+CST0940,Laki-laki,45-54,Bali,2019-07-16,False
+CST0941,Laki-laki,18-24,Sulawesi Selatan,2019-03-08,False
+CST0942,Perempuan,55+,Lampung,2022-04-18,False
+CST0943,Laki-laki,18-24,Jawa Tengah,2020-09-09,True
+CST0944,Perempuan,<18,DKI Jakarta,2021-12-05,False
+CST0945,Perempuan,45-54,Jawa Tengah,2020-06-15,True
+CST0946,Perempuan,18-24,Sulawesi Selatan,2020-02-17,False
+CST0947,Laki-laki,35-44,DKI Jakarta,2018-08-11,False
+CST0948,Perempuan,35-44,DKI Jakarta,2022-11-07,False
+CST0949,Perempuan,35-44,DKI Jakarta,2022-08-16,True
+CST0950,Perempuan,55+,Jawa Tengah,2019-04-13,False
+CST0951,Laki-laki,18-24,DI Yogyakarta,2021-09-07,False
+CST0952,Perempuan,35-44,Banten,2019-02-16,False
+CST0953,Perempuan,18-24,Papua,2019-09-18,False
+CST0954,Perempuan,25-34,DKI Jakarta,2021-06-29,True
+CST0955,Perempuan,35-44,Sumatera Selatan,2020-10-08,False
+CST0956,Perempuan,25-34,Bali,2022-08-05,False
+CST0957,Laki-laki,25-34,Jawa Barat,2020-03-12,False
+CST0958,Laki-laki,25-34,Papua,2023-03-08,False
+CST0959,Laki-laki,25-34,Jawa Barat,2022-04-10,False
+CST0960,Perempuan,55+,DI Yogyakarta,2021-10-23,False
+CST0961,Perempuan,18-24,DI Yogyakarta,2018-09-12,False
+CST0962,Laki-laki,25-34,Sulawesi Selatan,2022-01-26,False
+CST0963,Perempuan,45-54,Jawa Tengah,2021-11-17,False
+CST0964,Perempuan,25-34,DKI Jakarta,2020-02-01,False
+CST0965,Laki-laki,18-24,Jawa Tengah,2021-09-19,False
+CST0966,Laki-laki,25-34,Jawa Barat,2019-07-19,False
+CST0967,Laki-laki,25-34,Bali,2021-10-23,False
+CST0968,Laki-laki,18-24,Sulawesi Selatan,2022-04-28,False
+CST0969,Laki-laki,35-44,Lampung,2020-12-26,False
+CST0970,Laki-laki,25-34,DKI Jakarta,2022-06-07,False
+CST0971,Laki-laki,45-54,Bali,2019-02-04,False
+CST0972,Perempuan,35-44,Riau,2018-10-14,False
+CST0973,Laki-laki,35-44,Sulawesi Selatan,2022-03-20,False
+CST0974,Perempuan,<18,DKI Jakarta,2018-08-25,False
+CST0975,Laki-laki,25-34,DKI Jakarta,2020-03-25,False
+CST0976,Laki-laki,18-24,DKI Jakarta,2020-07-16,True
+CST0977,Laki-laki,45-54,Jawa Tengah,2019-02-18,False
+CST0978,Laki-laki,18-24,Jawa Tengah,2023-05-10,True
+CST0979,Perempuan,18-24,Papua,2023-08-19,False
+CST0980,Laki-laki,25-34,Jawa Barat,2019-02-24,False
+CST0981,Perempuan,18-24,Jawa Barat,2018-01-29,True
+CST0982,Perempuan,18-24,Jawa Tengah,2019-10-23,False
+CST0983,Perempuan,25-34,Bali,2019-03-26,False
+CST0984,Perempuan,18-24,Riau,2019-01-15,False
+CST0985,Perempuan,18-24,Bali,2021-06-04,False
+CST0986,Laki-laki,25-34,Jawa Timur,2018-12-22,False
+CST0987,Perempuan,35-44,Banten,2022-08-24,False
+CST0988,Laki-laki,25-34,Kalimantan Timur,2019-12-28,False
+CST0989,Laki-laki,25-34,Jawa Timur,2022-01-07,False
+CST0990,Perempuan,25-34,DKI Jakarta,2020-03-20,False
+CST0991,Perempuan,25-34,DKI Jakarta,2023-03-19,False
+CST0992,Perempuan,45-54,DKI Jakarta,2019-02-20,False
+CST0993,Laki-laki,18-24,Sumatera Utara,2019-08-23,True
+CST0994,Perempuan,35-44,DKI Jakarta,2021-09-01,False
+CST0995,Laki-laki,45-54,Jawa Barat,2018-03-20,False
+CST0996,Laki-laki,35-44,Jawa Barat,2022-04-17,False
+CST0997,Laki-laki,18-24,Jawa Tengah,2020-12-30,True
+CST0998,Laki-laki,18-24,Jawa Barat,2021-05-05,False
+CST0999,Laki-laki,35-44,Banten,2018-02-27,False
+CST1000,Perempuan,18-24,DKI Jakarta,2021-12-18,False
+CST1001,Perempuan,35-44,DKI Jakarta,2022-02-01,False
+CST1002,Perempuan,35-44,Jawa Timur,2023-09-27,True
+CST1003,Perempuan,35-44,Jawa Barat,2021-12-29,True
+CST1004,Perempuan,18-24,Jawa Barat,2021-04-23,False
+CST1005,Perempuan,35-44,DKI Jakarta,2020-04-18,False
+CST1006,Perempuan,35-44,Sumatera Selatan,2022-10-17,False
+CST1007,Laki-laki,35-44,Banten,2021-09-16,False
+CST1008,Perempuan,18-24,DKI Jakarta,2021-02-18,False
+CST1009,Perempuan,<18,DKI Jakarta,2018-08-01,False
+CST1010,Laki-laki,25-34,Papua,2019-05-22,False
+CST1011,Laki-laki,18-24,Banten,2022-04-19,False
+CST1012,Perempuan,25-34,Jawa Timur,2022-09-29,False
+CST1013,Laki-laki,45-54,Sumatera Utara,2021-05-29,True
+CST1014,Perempuan,25-34,Sulawesi Selatan,2020-10-12,True
+CST1015,Laki-laki,35-44,Sulawesi Selatan,2021-02-17,False
+CST1016,Perempuan,<18,Jawa Timur,2021-06-24,False
+CST1017,Laki-laki,18-24,Jawa Timur,2023-04-17,False
+CST1018,Perempuan,18-24,DKI Jakarta,2020-02-12,False
+CST1019,Perempuan,25-34,Lampung,2022-03-10,True
+CST1020,Laki-laki,45-54,Jawa Tengah,2020-12-17,True
+CST1021,Perempuan,18-24,DKI Jakarta,2021-02-25,False
+CST1022,Laki-laki,25-34,Lampung,2022-09-19,False
+CST1023,Laki-laki,25-34,Lampung,2019-12-18,False
+CST1024,Laki-laki,45-54,Papua,2018-04-14,False
+CST1025,Perempuan,18-24,DI Yogyakarta,2018-07-24,False
+CST1026,Laki-laki,18-24,Papua,2021-10-18,False
+CST1027,Laki-laki,<18,Jawa Barat,2022-07-03,False
+CST1028,Laki-laki,25-34,Kalimantan Timur,2021-08-25,True
+CST1029,Perempuan,18-24,Bali,2023-08-11,True
+CST1030,Perempuan,45-54,Jawa Barat,2023-08-21,False
+CST1031,Laki-laki,25-34,DKI Jakarta,2023-01-24,False
+CST1032,Laki-laki,25-34,Papua,2020-01-17,False
+CST1033,Perempuan,25-34,Jawa Barat,2022-07-22,False
+CST1034,Laki-laki,18-24,DI Yogyakarta,2021-05-22,False
+CST1035,Perempuan,25-34,DKI Jakarta,2023-07-12,False
+CST1036,Perempuan,55+,DKI Jakarta,2020-08-13,False
+CST1037,Perempuan,35-44,Jawa Timur,2019-06-02,True
+CST1038,Laki-laki,45-54,Jawa Barat,2021-12-09,True
+CST1039,Perempuan,35-44,Banten,2020-10-28,False
+CST1040,Perempuan,18-24,Jawa Tengah,2023-08-15,False
+CST1041,Perempuan,18-24,DKI Jakarta,2018-09-30,True
+CST1042,Laki-laki,<18,DKI Jakarta,2019-02-26,True
+CST1043,Laki-laki,18-24,Jawa Barat,2022-01-21,False
+CST1044,Laki-laki,18-24,DKI Jakarta,2020-02-21,False
+CST1045,Perempuan,25-34,Bali,2021-05-29,False
+CST1046,Perempuan,35-44,Jawa Timur,2023-09-04,True
+CST1047,Laki-laki,45-54,DKI Jakarta,2020-09-02,False
+CST1048,Perempuan,35-44,Jawa Timur,2022-10-10,False
+CST1049,Laki-laki,45-54,DKI Jakarta,2019-02-21,False
+CST1050,Perempuan,18-24,DKI Jakarta,2018-08-03,False
+CST1051,Perempuan,<18,Jawa Barat,2021-02-09,False
+CST1052,Laki-laki,35-44,Kalimantan Timur,2020-07-02,False
+CST1053,Laki-laki,18-24,Lampung,2022-05-02,False
+CST1054,Laki-laki,18-24,Bali,2023-07-18,False
+CST1055,Perempuan,25-34,Jawa Barat,2019-03-04,False
+CST1056,Perempuan,18-24,Jawa Barat,2020-01-03,False
+CST1057,Perempuan,25-34,Jawa Tengah,2019-02-17,False
+CST1058,Laki-laki,25-34,Sumatera Utara,2022-06-14,False
+CST1059,Perempuan,25-34,Papua,2018-08-20,False
+CST1060,Laki-laki,35-44,DKI Jakarta,2020-04-14,False
+CST1061,Perempuan,25-34,DKI Jakarta,2018-09-15,True
+CST1062,Laki-laki,18-24,Banten,2021-07-03,True
+CST1063,Perempuan,18-24,Kalimantan Timur,2019-02-07,False
+CST1064,Perempuan,25-34,Kalimantan Timur,2020-02-09,False
+CST1065,Perempuan,35-44,Banten,2018-03-06,False
+CST1066,Perempuan,35-44,Aceh,2020-08-07,False
+CST1067,Laki-laki,35-44,Jawa Timur,2018-06-22,False
+CST1068,Laki-laki,18-24,Lampung,2021-06-04,False
+CST1069,Perempuan,25-34,Aceh,2021-11-12,False
+CST1070,Laki-laki,25-34,Kalimantan Timur,2019-09-30,True
+CST1071,Laki-laki,25-34,Jawa Barat,2020-08-06,False
+CST1072,Perempuan,25-34,DKI Jakarta,2022-08-22,False
+CST1073,Perempuan,25-34,Jawa Tengah,2020-01-22,True
+CST1074,Laki-laki,25-34,Jawa Timur,2019-10-24,False
+CST1075,Laki-laki,35-44,DI Yogyakarta,2018-05-23,False
+CST1076,Laki-laki,18-24,DKI Jakarta,2023-03-21,False
+CST1077,Perempuan,35-44,Jawa Barat,2019-05-01,False
+CST1078,Perempuan,18-24,Sulawesi Selatan,2020-09-18,True
+CST1079,Perempuan,18-24,DKI Jakarta,2021-12-31,True
+CST1080,Perempuan,55+,Jawa Barat,2018-10-20,False
+CST1081,Laki-laki,55+,Jawa Barat,2022-07-02,False
+CST1082,Perempuan,18-24,Jawa Tengah,2020-04-17,False
+CST1083,Perempuan,25-34,DKI Jakarta,2020-11-03,False
+CST1084,Laki-laki,18-24,DI Yogyakarta,2022-10-17,False
+CST1085,Perempuan,25-34,Jawa Timur,2018-09-29,True
+CST1086,Perempuan,35-44,Lampung,2020-11-14,False
+CST1087,Perempuan,55+,Jawa Timur,2023-05-13,False
+CST1088,Perempuan,25-34,Jawa Barat,2020-03-16,False
+CST1089,Laki-laki,25-34,DKI Jakarta,2022-09-01,True
+CST1090,Laki-laki,25-34,DKI Jakarta,2023-03-05,False
+CST1091,Perempuan,25-34,Jawa Tengah,2020-06-01,True
+CST1092,Laki-laki,45-54,DKI Jakarta,2020-04-11,False
+CST1093,Perempuan,45-54,Jawa Barat,2021-01-17,False
+CST1094,Perempuan,25-34,Jawa Tengah,2023-08-03,True
+CST1095,Perempuan,25-34,Jawa Barat,2021-01-10,False
+CST1096,Perempuan,18-24,DKI Jakarta,2022-05-14,False
+CST1097,Perempuan,18-24,Sulawesi Selatan,2022-06-15,False
+CST1098,Perempuan,35-44,Riau,2023-03-05,False
+CST1099,Perempuan,25-34,DKI Jakarta,2022-12-10,False
+CST1100,Laki-laki,25-34,DKI Jakarta,2021-05-05,False
+CST1101,Laki-laki,25-34,Aceh,2018-10-01,True
+CST1102,Laki-laki,35-44,DKI Jakarta,2019-08-13,False
+CST1103,Laki-laki,18-24,Papua,2019-08-06,True
+CST1104,Laki-laki,35-44,DKI Jakarta,2020-08-25,False
+CST1105,Laki-laki,45-54,DI Yogyakarta,2023-06-14,False
+CST1106,Perempuan,45-54,Jawa Barat,2021-06-12,True
+CST1107,Perempuan,25-34,Riau,2021-08-03,True
+CST1108,Laki-laki,18-24,Jawa Barat,2019-07-26,False
+CST1109,Perempuan,25-34,Banten,2019-06-29,False
+CST1110,Perempuan,25-34,DKI Jakarta,2021-12-31,False
+CST1111,Laki-laki,18-24,Jawa Barat,2018-05-07,False
+CST1112,Perempuan,25-34,Sulawesi Selatan,2020-01-03,False
+CST1113,Perempuan,25-34,Jawa Timur,2019-02-21,False
+CST1114,Laki-laki,45-54,Lampung,2019-09-30,False
+CST1115,Perempuan,18-24,Jawa Timur,2018-02-10,False
+CST1116,Laki-laki,25-34,DI Yogyakarta,2020-02-26,True
+CST1117,Perempuan,35-44,Jawa Timur,2018-10-24,False
+CST1118,Laki-laki,35-44,Papua,2022-06-09,True
+CST1119,Perempuan,45-54,Aceh,2018-02-11,True
+CST1120,Perempuan,35-44,Jawa Barat,2018-02-02,True
+CST1121,Perempuan,45-54,DI Yogyakarta,2021-07-23,False
+CST1122,Laki-laki,25-34,Kalimantan Timur,2019-09-08,False
+CST1123,Perempuan,25-34,DKI Jakarta,2020-08-05,True
+CST1124,Perempuan,<18,Jawa Tengah,2022-03-28,True
+CST1125,Perempuan,<18,DKI Jakarta,2018-06-09,True
+CST1126,Perempuan,18-24,Kalimantan Timur,2023-05-07,False
+CST1127,Perempuan,18-24,DKI Jakarta,2022-09-28,True
+CST1128,Perempuan,18-24,DKI Jakarta,2023-01-17,False
+CST1129,Perempuan,18-24,Jawa Timur,2022-12-03,True
+CST1130,Perempuan,<18,Jawa Tengah,2022-09-29,True
+CST1131,Perempuan,45-54,Kalimantan Timur,2019-08-04,True
+CST1132,Laki-laki,<18,Papua,2018-08-08,False
+CST1133,Laki-laki,35-44,Jawa Timur,2019-01-14,False
+CST1134,Laki-laki,18-24,DKI Jakarta,2022-10-16,False
+CST1135,Perempuan,45-54,Sumatera Utara,2022-01-10,False
+CST1136,Laki-laki,45-54,Jawa Tengah,2020-08-21,True
+CST1137,Perempuan,25-34,Jawa Timur,2021-03-15,False
+CST1138,Perempuan,35-44,Jawa Barat,2018-08-21,False
+CST1139,Laki-laki,<18,Jawa Timur,2021-10-26,False
+CST1140,Perempuan,55+,Jawa Barat,2020-07-10,False
+CST1141,Laki-laki,45-54,Sulawesi Selatan,2019-01-02,False
+CST1142,Laki-laki,45-54,Jawa Tengah,2019-04-26,False
+CST1143,Perempuan,25-34,DI Yogyakarta,2022-05-16,False
+CST1144,Laki-laki,25-34,Jawa Tengah,2021-01-23,False
+CST1145,Laki-laki,45-54,Jawa Barat,2023-02-09,False
+CST1146,Perempuan,18-24,Kalimantan Timur,2023-07-28,True
+CST1147,Laki-laki,25-34,Jawa Tengah,2018-08-04,False
+CST1148,Perempuan,18-24,DKI Jakarta,2019-12-26,False
+CST1149,Perempuan,45-54,Jawa Tengah,2023-01-14,False
+CST1150,Laki-laki,18-24,Jawa Barat,2019-12-13,False
+CST1151,Laki-laki,18-24,Kalimantan Timur,2023-03-03,True
+CST1152,Perempuan,25-34,Jawa Timur,2022-12-31,False
+CST1153,Perempuan,35-44,Sumatera Utara,2020-09-11,False
+CST1154,Laki-laki,25-34,DKI Jakarta,2021-03-04,False
+CST1155,Perempuan,18-24,Jawa Barat,2021-01-11,False
+CST1156,Laki-laki,<18,Papua,2019-01-26,False
+CST1157,Perempuan,35-44,Bali,2020-12-06,False
+CST1158,Laki-laki,55+,DKI Jakarta,2019-01-27,False
+CST1159,Laki-laki,35-44,Jawa Barat,2019-01-20,False
+CST1160,Laki-laki,25-34,Jawa Barat,2021-07-06,False
+CST1161,Perempuan,45-54,Banten,2020-07-22,False
+CST1162,Perempuan,25-34,Sulawesi Selatan,2023-05-25,False
+CST1163,Perempuan,25-34,Sumatera Utara,2019-02-03,False
+CST1164,Laki-laki,25-34,Jawa Timur,2019-01-18,True
+CST1165,Laki-laki,25-34,Bali,2023-08-20,False
+CST1166,Laki-laki,35-44,Jawa Timur,2021-12-01,False
+CST1167,Perempuan,25-34,DKI Jakarta,2023-03-29,False
+CST1168,Perempuan,25-34,Jawa Tengah,2020-01-28,True
+CST1169,Perempuan,18-24,Aceh,2020-09-17,False
+CST1170,Laki-laki,18-24,Bali,2023-03-28,False
+CST1171,Perempuan,25-34,Jawa Tengah,2022-10-06,False
+CST1172,Laki-laki,18-24,Banten,2022-02-15,False
+CST1173,Perempuan,18-24,Riau,2019-10-23,False
+CST1174,Laki-laki,25-34,Jawa Timur,2023-07-22,False
+CST1175,Perempuan,35-44,Jawa Barat,2021-02-08,False
+CST1176,Laki-laki,35-44,Papua,2023-07-19,False
+CST1177,Perempuan,25-34,DI Yogyakarta,2020-02-04,False
+CST1178,Perempuan,45-54,Jawa Barat,2022-07-31,True
+CST1179,Perempuan,45-54,Jawa Timur,2022-03-27,True
+CST1180,Laki-laki,35-44,Jawa Timur,2019-08-06,True
+CST1181,Perempuan,25-34,DKI Jakarta,2019-11-02,False
+CST1182,Perempuan,18-24,Aceh,2022-10-18,False
+CST1183,Perempuan,55+,Jawa Timur,2019-06-22,False
+CST1184,Laki-laki,18-24,DI Yogyakarta,2022-12-27,False
+CST1185,Perempuan,18-24,DKI Jakarta,2021-03-31,False
+CST1186,Perempuan,25-34,Jawa Tengah,2019-03-06,False
+CST1187,Laki-laki,18-24,DKI Jakarta,2022-06-26,False
+CST1188,Perempuan,55+,Sulawesi Selatan,2018-07-08,False
+CST1189,Laki-laki,25-34,Jawa Tengah,2022-10-13,False
+CST1190,Laki-laki,25-34,Jawa Tengah,2022-08-29,False
+CST1191,Laki-laki,25-34,DKI Jakarta,2022-07-07,False
+CST1192,Laki-laki,25-34,DKI Jakarta,2023-07-05,True
+CST1193,Perempuan,18-24,DKI Jakarta,2021-03-30,False
+CST1194,Perempuan,25-34,Jawa Barat,2020-04-30,True
+CST1195,Perempuan,35-44,Jawa Tengah,2018-06-19,False
+CST1196,Perempuan,25-34,Jawa Tengah,2020-04-09,False
+CST1197,Laki-laki,35-44,Jawa Tengah,2020-12-16,True
+CST1198,Perempuan,18-24,Jawa Tengah,2021-06-17,False
+CST1199,Perempuan,18-24,Jawa Barat,2020-02-08,False
+CST1200,Perempuan,18-24,Jawa Barat,2018-12-24,False
+CST1201,Perempuan,25-34,DKI Jakarta,2021-08-18,True
+CST1202,Perempuan,35-44,Kalimantan Timur,2021-01-25,False
+CST1203,Perempuan,35-44,Jawa Tengah,2022-08-16,False
+CST1204,Perempuan,25-34,DKI Jakarta,2023-09-08,False
+CST1205,Laki-laki,25-34,DKI Jakarta,2022-03-10,True
+CST1206,Laki-laki,35-44,DI Yogyakarta,2022-01-01,False
+CST1207,Perempuan,18-24,Sumatera Utara,2021-11-03,False
+CST1208,Perempuan,18-24,Banten,2018-03-14,False
+CST1209,Perempuan,55+,Jawa Timur,2018-09-11,False
+CST1210,Perempuan,25-34,Jawa Barat,2023-04-19,False
+CST1211,Laki-laki,55+,Papua,2019-05-31,False
+CST1212,Laki-laki,25-34,Bali,2020-11-09,False
+CST1213,Perempuan,35-44,Jawa Barat,2022-07-07,True
+CST1214,Perempuan,18-24,Kalimantan Timur,2019-02-25,True
+CST1215,Laki-laki,18-24,Sulawesi Selatan,2020-05-28,False
+CST1216,Perempuan,25-34,Jawa Barat,2018-05-16,True
+CST1217,Perempuan,25-34,Jawa Timur,2021-08-17,False
+CST1218,Perempuan,18-24,DKI Jakarta,2022-06-21,True
+CST1219,Perempuan,18-24,DKI Jakarta,2018-02-02,False
+CST1220,Laki-laki,18-24,Sumatera Utara,2022-11-26,False
+CST1221,Perempuan,35-44,Jawa Barat,2018-10-05,False
+CST1222,Perempuan,25-34,Bali,2020-01-20,False
+CST1223,Laki-laki,18-24,Papua,2018-01-17,False
+CST1224,Laki-laki,18-24,DKI Jakarta,2021-11-02,False
+CST1225,Perempuan,18-24,Jawa Timur,2020-03-28,False
+CST1226,Laki-laki,25-34,Bali,2022-07-19,False
+CST1227,Laki-laki,18-24,Sulawesi Selatan,2019-04-12,True
+CST1228,Perempuan,35-44,Sulawesi Selatan,2019-09-20,False
+CST1229,Laki-laki,<18,Jawa Barat,2021-04-25,True
+CST1230,Perempuan,18-24,Jawa Timur,2019-08-23,True
+CST1231,Laki-laki,45-54,Jawa Tengah,2022-10-05,False
+CST1232,Perempuan,35-44,Papua,2021-10-16,False
+CST1233,Laki-laki,18-24,Jawa Barat,2023-01-21,False
+CST1234,Laki-laki,35-44,Lampung,2023-01-30,False
+CST1235,Laki-laki,25-34,Jawa Barat,2023-03-03,False
+CST1236,Perempuan,35-44,Papua,2019-11-11,False
+CST1237,Perempuan,25-34,Banten,2023-01-10,False
+CST1238,Laki-laki,35-44,Jawa Timur,2018-05-29,False
+CST1239,Perempuan,55+,Jawa Tengah,2022-02-04,False
+CST1240,Perempuan,18-24,Jawa Barat,2020-03-28,False
+CST1241,Perempuan,25-34,Jawa Barat,2022-10-11,False
+CST1242,Laki-laki,25-34,DKI Jakarta,2022-07-05,False
+CST1243,Perempuan,18-24,DKI Jakarta,2022-07-31,False
+CST1244,Laki-laki,<18,Jawa Barat,2021-10-10,True
+CST1245,Laki-laki,18-24,Sulawesi Selatan,2023-04-24,True
+CST1246,Perempuan,25-34,Jawa Tengah,2019-10-20,False
+CST1247,Perempuan,25-34,DKI Jakarta,2020-11-19,False
+CST1248,Laki-laki,25-34,Kalimantan Timur,2019-07-31,False
+CST1249,Laki-laki,18-24,Jawa Tengah,2019-12-24,False
+CST1250,Perempuan,25-34,Aceh,2022-06-30,False
+CST1251,Perempuan,45-54,Banten,2019-11-15,False
+CST1252,Laki-laki,25-34,DKI Jakarta,2020-01-12,False
+CST1253,Perempuan,25-34,Jawa Timur,2023-08-08,False
+CST1254,Laki-laki,35-44,Banten,2022-06-16,True
+CST1255,Laki-laki,35-44,DKI Jakarta,2022-01-28,True
+CST1256,Perempuan,25-34,DKI Jakarta,2018-02-19,False
+CST1257,Laki-laki,35-44,DKI Jakarta,2018-04-13,False
+CST1258,Laki-laki,25-34,Jawa Barat,2019-01-03,False
+CST1259,Perempuan,45-54,Jawa Timur,2020-07-24,True
+CST1260,Perempuan,18-24,Jawa Timur,2022-09-11,False
+CST1261,Laki-laki,18-24,DKI Jakarta,2022-12-08,False
+CST1262,Perempuan,18-24,Banten,2021-11-21,False
+CST1263,Perempuan,35-44,Jawa Tengah,2022-12-06,False
+CST1264,Laki-laki,25-34,Jawa Barat,2023-06-19,False
+CST1265,Perempuan,18-24,DKI Jakarta,2023-05-22,False
+CST1266,Laki-laki,18-24,DKI Jakarta,2019-01-25,False
+CST1267,Laki-laki,45-54,Jawa Barat,2021-09-28,False
+CST1268,Perempuan,35-44,DKI Jakarta,2020-02-12,False
+CST1269,Perempuan,25-34,Jawa Barat,2019-01-29,False
+CST1270,Laki-laki,25-34,Jawa Tengah,2019-11-14,False
+CST1271,Perempuan,25-34,Jawa Tengah,2018-09-27,True
+CST1272,Perempuan,25-34,Jawa Barat,2018-05-29,False
+CST1273,Laki-laki,45-54,Jawa Barat,2020-03-21,False
+CST1274,Laki-laki,18-24,Jawa Tengah,2018-01-28,False
+CST1275,Laki-laki,25-34,DI Yogyakarta,2021-04-20,True
+CST1276,Perempuan,25-34,Sulawesi Selatan,2018-06-15,False
+CST1277,Perempuan,25-34,Jawa Tengah,2023-08-27,True
+CST1278,Laki-laki,25-34,Jawa Barat,2021-03-19,False
+CST1279,Perempuan,25-34,Jawa Barat,2018-12-05,False
+CST1280,Perempuan,18-24,DI Yogyakarta,2020-12-04,False
+CST1281,Perempuan,25-34,DKI Jakarta,2020-04-21,False
+CST1282,Laki-laki,18-24,Papua,2018-07-08,False
+CST1283,Perempuan,18-24,Banten,2019-10-13,False
+CST1284,Laki-laki,18-24,Banten,2018-10-21,False
+CST1285,Laki-laki,35-44,DKI Jakarta,2023-02-01,True
+CST1286,Perempuan,25-34,Jawa Tengah,2021-08-15,False
+CST1287,Laki-laki,25-34,Jawa Timur,2022-07-06,False
+CST1288,Laki-laki,35-44,DKI Jakarta,2020-03-13,False
+CST1289,Laki-laki,35-44,Jawa Barat,2019-03-07,False
+CST1290,Laki-laki,25-34,Sumatera Selatan,2022-02-27,False
+CST1291,Laki-laki,25-34,Jawa Tengah,2019-05-02,False
+CST1292,Perempuan,25-34,Jawa Timur,2018-03-30,False
+CST1293,Laki-laki,25-34,DKI Jakarta,2018-09-28,False
+CST1294,Laki-laki,25-34,Sumatera Utara,2023-05-11,False
+CST1295,Laki-laki,35-44,Sumatera Utara,2022-11-08,True
+CST1296,Perempuan,45-54,Jawa Tengah,2020-06-18,False
+CST1297,Perempuan,18-24,Jawa Timur,2022-10-11,False
+CST1298,Laki-laki,18-24,Jawa Timur,2018-10-05,False
+CST1299,Perempuan,25-34,Jawa Tengah,2023-06-24,False
+CST1300,Laki-laki,18-24,Jawa Barat,2022-06-22,False
+CST1301,Laki-laki,<18,Riau,2020-05-11,False
+CST1302,Laki-laki,45-54,Jawa Tengah,2019-08-29,True
+CST1303,Laki-laki,18-24,Jawa Barat,2020-11-27,True
+CST1304,Laki-laki,45-54,Jawa Timur,2020-10-10,False
+CST1305,Perempuan,35-44,Bali,2022-02-15,False
+CST1306,Laki-laki,35-44,DKI Jakarta,2019-12-09,False
+CST1307,Perempuan,18-24,Jawa Barat,2020-09-04,False
+CST1308,Laki-laki,18-24,Banten,2022-12-23,True
+CST1309,Laki-laki,25-34,Jawa Barat,2020-03-16,False
+CST1310,Laki-laki,18-24,Bali,2022-03-14,False
+CST1311,Perempuan,18-24,DKI Jakarta,2019-12-21,True
+CST1312,Laki-laki,25-34,Sulawesi Selatan,2020-08-06,False
+CST1313,Perempuan,18-24,DKI Jakarta,2019-04-19,False
+CST1314,Laki-laki,18-24,DKI Jakarta,2019-07-22,False
+CST1315,Laki-laki,35-44,Sumatera Selatan,2020-12-17,False
+CST1316,Laki-laki,18-24,Jawa Tengah,2018-08-03,False
+CST1317,Laki-laki,<18,Jawa Barat,2020-06-18,True
+CST1318,Laki-laki,25-34,Jawa Barat,2022-12-07,True
+CST1319,Laki-laki,55+,Jawa Tengah,2023-06-06,False
+CST1320,Perempuan,25-34,Jawa Timur,2021-01-01,False
+CST1321,Laki-laki,18-24,Papua,2021-07-18,True
+CST1322,Perempuan,25-34,Papua,2021-06-11,False
+CST1323,Laki-laki,45-54,Banten,2018-07-03,False
+CST1324,Perempuan,35-44,Jawa Timur,2019-11-05,True
+CST1325,Perempuan,25-34,Jawa Timur,2022-08-09,True
+CST1326,Laki-laki,25-34,Banten,2019-03-11,False
+CST1327,Laki-laki,25-34,DKI Jakarta,2020-12-02,False
+CST1328,Perempuan,18-24,Jawa Barat,2021-08-29,True
+CST1329,Perempuan,35-44,DKI Jakarta,2019-11-19,False
+CST1330,Laki-laki,35-44,DKI Jakarta,2020-06-06,True
+CST1331,Laki-laki,55+,DKI Jakarta,2018-03-10,False
+CST1332,Perempuan,18-24,Jawa Timur,2019-02-24,False
+CST1333,Laki-laki,<18,Sulawesi Selatan,2018-08-31,False
+CST1334,Perempuan,25-34,Jawa Timur,2022-02-06,False
+CST1335,Laki-laki,35-44,Jawa Barat,2022-08-07,False
+CST1336,Laki-laki,35-44,DKI Jakarta,2023-07-02,True
+CST1337,Perempuan,18-24,Jawa Tengah,2022-02-10,True
+CST1338,Perempuan,18-24,Jawa Barat,2019-03-16,False
+CST1339,Laki-laki,25-34,Jawa Tengah,2021-07-10,False
+CST1340,Perempuan,25-34,Papua,2021-04-23,False
+CST1341,Perempuan,45-54,DKI Jakarta,2020-12-14,False
+CST1342,Perempuan,25-34,DKI Jakarta,2021-08-24,False
+CST1343,Laki-laki,35-44,Jawa Timur,2021-06-07,False
+CST1344,Perempuan,25-34,Aceh,2019-09-07,False
+CST1345,Perempuan,35-44,Sulawesi Selatan,2019-02-24,False
+CST1346,Perempuan,25-34,Sumatera Selatan,2023-03-16,True
+CST1347,Perempuan,35-44,Jawa Barat,2018-10-03,False
+CST1348,Laki-laki,18-24,Papua,2022-05-04,False
+CST1349,Perempuan,25-34,DKI Jakarta,2022-11-02,False
+CST1350,Perempuan,18-24,DKI Jakarta,2022-09-09,False
+CST1351,Laki-laki,25-34,Kalimantan Timur,2021-04-09,False
+CST1352,Laki-laki,25-34,Lampung,2020-03-21,False
+CST1353,Laki-laki,18-24,DKI Jakarta,2021-10-10,True
+CST1354,Perempuan,55+,DKI Jakarta,2021-08-05,False
+CST1355,Laki-laki,18-24,DKI Jakarta,2020-01-20,True
+CST1356,Perempuan,35-44,DKI Jakarta,2021-04-11,False
+CST1357,Perempuan,55+,DKI Jakarta,2018-10-28,False
+CST1358,Perempuan,<18,Papua,2019-08-23,False
+CST1359,Perempuan,35-44,Banten,2019-06-13,False
+CST1360,Perempuan,18-24,Sulawesi Selatan,2018-10-05,True
+CST1361,Laki-laki,18-24,Sulawesi Selatan,2019-10-25,False
+CST1362,Perempuan,25-34,Jawa Tengah,2021-10-01,False
+CST1363,Laki-laki,45-54,Bali,2019-08-03,False
+CST1364,Perempuan,<18,Jawa Tengah,2022-03-11,True
+CST1365,Laki-laki,25-34,Jawa Barat,2021-10-21,False
+CST1366,Perempuan,25-34,Jawa Tengah,2019-11-22,False
+CST1367,Perempuan,45-54,Jawa Tengah,2019-09-29,False
+CST1368,Perempuan,18-24,Bali,2023-01-23,False
+CST1369,Laki-laki,35-44,Papua,2023-08-08,False
+CST1370,Laki-laki,35-44,Jawa Timur,2020-04-02,False
+CST1371,Perempuan,35-44,Sulawesi Selatan,2023-02-17,True
+CST1372,Laki-laki,45-54,DKI Jakarta,2020-05-24,False
+CST1373,Perempuan,35-44,Sulawesi Selatan,2020-07-28,False
+CST1374,Laki-laki,18-24,Jawa Barat,2022-08-10,False
+CST1375,Perempuan,25-34,DKI Jakarta,2020-07-30,False
+CST1376,Laki-laki,25-34,Jawa Barat,2023-03-14,True
+CST1377,Perempuan,25-34,Jawa Tengah,2023-08-13,False
+CST1378,Perempuan,25-34,DKI Jakarta,2022-10-13,True
+CST1379,Laki-laki,25-34,Lampung,2018-01-25,False
+CST1380,Laki-laki,25-34,DKI Jakarta,2023-02-10,False
+CST1381,Laki-laki,55+,Riau,2018-03-02,False
+CST1382,Perempuan,18-24,Sumatera Utara,2018-05-03,False
+CST1383,Perempuan,45-54,Jawa Barat,2022-03-01,False
+CST1384,Perempuan,25-34,Jawa Barat,2021-04-01,False
+CST1385,Perempuan,25-34,Sumatera Utara,2022-09-19,False
+CST1386,Perempuan,35-44,Jawa Tengah,2020-11-28,False
+CST1387,Laki-laki,25-34,Banten,2021-01-11,True
+CST1388,Laki-laki,25-34,Jawa Barat,2022-09-27,True
+CST1389,Laki-laki,25-34,Jawa Timur,2019-06-30,False
+CST1390,Perempuan,25-34,Papua,2021-08-03,True
+CST1391,Perempuan,45-54,DKI Jakarta,2018-06-04,False
+CST1392,Laki-laki,35-44,Jawa Timur,2021-06-16,False
+CST1393,Perempuan,18-24,Jawa Barat,2021-09-24,False
+CST1394,Perempuan,18-24,Sulawesi Selatan,2020-07-26,False
+CST1395,Perempuan,25-34,Sulawesi Selatan,2019-05-27,False
+CST1396,Laki-laki,18-24,Jawa Barat,2020-07-20,True
+CST1397,Laki-laki,25-34,DKI Jakarta,2018-07-06,False
+CST1398,Perempuan,18-24,DKI Jakarta,2023-01-20,False
+CST1399,Perempuan,25-34,Jawa Timur,2022-08-30,False
+CST1400,Perempuan,<18,Jawa Timur,2019-01-26,False
+CST1401,Laki-laki,25-34,Papua,2021-07-07,False
+CST1402,Laki-laki,35-44,Jawa Timur,2019-10-17,False
+CST1403,Perempuan,25-34,Jawa Barat,2022-10-06,False
+CST1404,Perempuan,55+,Sumatera Selatan,2018-06-25,False
+CST1405,Perempuan,45-54,Jawa Timur,2020-02-03,False
+CST1406,Perempuan,25-34,Jawa Tengah,2020-07-19,False
+CST1407,Laki-laki,18-24,DKI Jakarta,2021-05-08,False
+CST1408,Perempuan,35-44,Jawa Barat,2019-12-12,False
+CST1409,Perempuan,45-54,Riau,2020-12-21,True
+CST1410,Laki-laki,35-44,Jawa Tengah,2021-09-12,False
+CST1411,Perempuan,18-24,Jawa Barat,2023-04-14,False
+CST1412,Laki-laki,55+,Jawa Tengah,2018-10-08,False
+CST1413,Laki-laki,18-24,Lampung,2023-05-18,False
+CST1414,Laki-laki,35-44,Jawa Barat,2022-11-21,False
+CST1415,Laki-laki,45-54,Jawa Timur,2020-12-17,True
+CST1416,Laki-laki,18-24,Aceh,2019-04-22,False
+CST1417,Laki-laki,45-54,DKI Jakarta,2019-12-17,False
+CST1418,Perempuan,18-24,Sumatera Utara,2018-08-31,False
+CST1419,Perempuan,55+,Jawa Tengah,2020-07-24,False
+CST1420,Laki-laki,18-24,Banten,2022-03-04,True
+CST1421,Laki-laki,55+,Jawa Barat,2020-04-17,False
+CST1422,Perempuan,18-24,Jawa Barat,2021-09-07,False
+CST1423,Laki-laki,35-44,Banten,2023-07-22,False
+CST1424,Laki-laki,25-34,DKI Jakarta,2021-12-03,False
+CST1425,Perempuan,25-34,Jawa Timur,2018-08-28,False
+CST1426,Perempuan,18-24,DKI Jakarta,2018-05-19,False
+CST1427,Perempuan,35-44,DKI Jakarta,2019-02-24,False
+CST1428,Perempuan,18-24,Papua,2022-05-04,False
+CST1429,Laki-laki,25-34,Jawa Timur,2018-10-31,True
+CST1430,Perempuan,18-24,Aceh,2021-06-28,False
+CST1431,Laki-laki,55+,DKI Jakarta,2023-07-20,False
+CST1432,Perempuan,<18,Jawa Tengah,2018-01-07,False
+CST1433,Laki-laki,18-24,DKI Jakarta,2021-03-14,False
+CST1434,Perempuan,18-24,Bali,2019-02-20,False
+CST1435,Laki-laki,25-34,Sulawesi Selatan,2021-02-18,False
+CST1436,Perempuan,18-24,DKI Jakarta,2021-02-21,False
+CST1437,Perempuan,25-34,Lampung,2018-05-30,False
+CST1438,Perempuan,45-54,DKI Jakarta,2022-12-09,False
+CST1439,Perempuan,35-44,Jawa Tengah,2020-04-18,False
+CST1440,Perempuan,25-34,Papua,2023-08-11,False
+CST1441,Perempuan,18-24,DI Yogyakarta,2022-08-24,True
+CST1442,Perempuan,35-44,Aceh,2018-09-01,False
+CST1443,Perempuan,18-24,Jawa Barat,2023-03-26,False
+CST1444,Perempuan,35-44,DKI Jakarta,2021-11-22,False
+CST1445,Perempuan,18-24,DKI Jakarta,2021-06-28,False
+CST1446,Perempuan,25-34,Jawa Timur,2020-05-28,False
+CST1447,Perempuan,25-34,Bali,2021-08-13,False
+CST1448,Perempuan,35-44,DKI Jakarta,2020-09-03,False
+CST1449,Perempuan,18-24,Banten,2022-03-04,True
+CST1450,Perempuan,25-34,Jawa Barat,2021-02-12,False
+CST1451,Laki-laki,18-24,Jawa Barat,2023-08-11,False
+CST1452,Perempuan,35-44,Banten,2019-07-07,False
+CST1453,Perempuan,45-54,Jawa Timur,2019-04-27,False
+CST1454,Perempuan,25-34,Bali,2019-08-23,False
+CST1455,Perempuan,25-34,DKI Jakarta,2021-03-10,False
+CST1456,Laki-laki,45-54,Sulawesi Selatan,2019-08-06,False
+CST1457,Perempuan,25-34,DKI Jakarta,2018-05-17,False
+CST1458,Perempuan,25-34,DKI Jakarta,2020-09-30,False
+CST1459,Perempuan,25-34,Banten,2023-06-06,False
+CST1460,Laki-laki,35-44,Kalimantan Timur,2022-06-23,False
+CST1461,Perempuan,18-24,Jawa Barat,2019-11-18,False
+CST1462,Perempuan,35-44,Jawa Barat,2021-12-04,False
+CST1463,Laki-laki,25-34,Jawa Tengah,2022-11-28,True
+CST1464,Laki-laki,18-24,DKI Jakarta,2020-06-28,False
+CST1465,Laki-laki,35-44,Bali,2022-10-26,False
+CST1466,Perempuan,25-34,Sulawesi Selatan,2023-07-28,False
+CST1467,Laki-laki,18-24,DKI Jakarta,2020-04-21,False
+CST1468,Laki-laki,25-34,Jawa Timur,2022-05-24,False
+CST1469,Perempuan,45-54,Sulawesi Selatan,2021-08-30,True
+CST1470,Laki-laki,45-54,Jawa Barat,2018-04-25,False
+CST1471,Laki-laki,55+,Banten,2019-07-23,False
+CST1472,Perempuan,45-54,DKI Jakarta,2022-04-03,False
+CST1473,Perempuan,<18,Jawa Tengah,2019-05-10,False
+CST1474,Perempuan,25-34,DKI Jakarta,2020-04-01,False
+CST1475,Perempuan,35-44,Kalimantan Timur,2022-05-28,False
+CST1476,Perempuan,25-34,Jawa Barat,2019-07-14,True
+CST1477,Perempuan,25-34,Jawa Barat,2020-11-07,True
+CST1478,Laki-laki,25-34,Kalimantan Timur,2022-01-09,False
+CST1479,Laki-laki,25-34,DKI Jakarta,2018-12-06,False
+CST1480,Perempuan,45-54,Jawa Barat,2022-04-04,True
+CST1481,Laki-laki,25-34,Jawa Barat,2019-09-04,False
+CST1482,Perempuan,25-34,Jawa Barat,2023-02-25,False
+CST1483,Perempuan,55+,Lampung,2018-03-15,False
+CST1484,Laki-laki,25-34,Sulawesi Selatan,2022-09-06,False
+CST1485,Laki-laki,18-24,DKI Jakarta,2022-10-28,False
+CST1486,Laki-laki,25-34,Sumatera Utara,2022-08-20,False
+CST1487,Perempuan,35-44,Jawa Timur,2023-07-28,False
+CST1488,Perempuan,35-44,Sumatera Selatan,2021-05-30,False
+CST1489,Perempuan,35-44,Jawa Barat,2018-05-06,False
+CST1490,Laki-laki,35-44,Jawa Tengah,2019-10-19,True
+CST1491,Perempuan,18-24,Jawa Timur,2021-04-14,False
+CST1492,Perempuan,45-54,Jawa Timur,2023-06-20,True
+CST1493,Laki-laki,45-54,Jawa Timur,2020-09-17,False
+CST1494,Perempuan,18-24,DKI Jakarta,2020-05-08,False
+CST1495,Perempuan,18-24,Sulawesi Selatan,2022-03-02,True
+CST1496,Laki-laki,55+,Jawa Timur,2023-03-15,False
+CST1497,Perempuan,45-54,Aceh,2021-11-07,False
+CST1498,Laki-laki,45-54,Jawa Barat,2019-09-25,False
+CST1499,Perempuan,45-54,Banten,2022-07-23,False
+CST1500,Laki-laki,25-34,Riau,2022-01-26,False
+CST1501,Perempuan,25-34,Banten,2019-11-26,False
+CST1502,Perempuan,25-34,DI Yogyakarta,2020-07-17,False
+CST1503,Perempuan,18-24,Bali,2018-04-26,True
+CST1504,Perempuan,35-44,Jawa Barat,2020-10-28,False
+CST1505,Perempuan,25-34,Jawa Tengah,2021-05-26,False
+CST1506,Perempuan,25-34,DKI Jakarta,2022-10-09,False
+CST1507,Perempuan,25-34,Jawa Tengah,2022-06-02,True
+CST1508,Perempuan,25-34,Jawa Barat,2023-03-19,False
+CST1509,Perempuan,18-24,Sumatera Utara,2018-10-31,False
+CST1510,Perempuan,18-24,Jawa Timur,2022-01-30,False
+CST1511,Perempuan,18-24,Jawa Timur,2023-05-30,False
+CST1512,Perempuan,18-24,Jawa Barat,2018-03-29,False
+CST1513,Perempuan,55+,Papua,2020-10-30,True
+CST1514,Laki-laki,18-24,DKI Jakarta,2018-11-04,True
+CST1515,Laki-laki,18-24,DKI Jakarta,2020-03-12,False
+CST1516,Laki-laki,25-34,DKI Jakarta,2018-06-13,False
+CST1517,Perempuan,25-34,Papua,2020-09-22,False
+CST1518,Laki-laki,18-24,Papua,2021-09-20,False
+CST1519,Perempuan,35-44,Banten,2023-08-28,False
+CST1520,Perempuan,35-44,DI Yogyakarta,2020-12-30,False
+CST1521,Laki-laki,18-24,DKI Jakarta,2021-04-13,True
+CST1522,Perempuan,18-24,Papua,2023-02-21,True
+CST1523,Laki-laki,45-54,DKI Jakarta,2022-12-29,False
+CST1524,Laki-laki,35-44,DKI Jakarta,2020-03-21,False
+CST1525,Perempuan,35-44,DKI Jakarta,2021-09-10,False
+CST1526,Perempuan,18-24,Jawa Tengah,2022-12-09,False
+CST1527,Perempuan,25-34,Sulawesi Selatan,2022-05-13,False
+CST1528,Laki-laki,25-34,Jawa Barat,2019-03-09,False
+CST1529,Perempuan,18-24,Papua,2022-07-06,False
+CST1530,Laki-laki,25-34,Jawa Timur,2021-02-25,False
+CST1531,Laki-laki,25-34,DKI Jakarta,2020-04-01,False
+CST1532,Laki-laki,25-34,Jawa Timur,2020-12-06,True
+CST1533,Laki-laki,35-44,Banten,2019-05-20,False
+CST1534,Laki-laki,35-44,Kalimantan Timur,2018-04-25,False
+CST1535,Laki-laki,25-34,Jawa Timur,2021-12-10,True
+CST1536,Perempuan,35-44,Jawa Tengah,2022-11-26,False
+CST1537,Laki-laki,18-24,Jawa Barat,2020-09-21,False
+CST1538,Laki-laki,35-44,Banten,2018-08-11,False
+CST1539,Laki-laki,18-24,Papua,2019-09-28,False
+CST1540,Perempuan,18-24,DKI Jakarta,2023-05-27,False
+CST1541,Laki-laki,25-34,DI Yogyakarta,2019-11-03,False
+CST1542,Perempuan,25-34,Jawa Tengah,2020-08-15,True
+CST1543,Perempuan,45-54,Jawa Barat,2020-07-21,True
+CST1544,Laki-laki,25-34,Aceh,2018-04-06,False
+CST1545,Perempuan,18-24,Jawa Timur,2019-09-24,False
+CST1546,Laki-laki,25-34,Jawa Barat,2022-08-29,False
+CST1547,Perempuan,25-34,DKI Jakarta,2023-05-04,True
+CST1548,Laki-laki,25-34,Jawa Barat,2019-11-29,False
+CST1549,Laki-laki,35-44,Kalimantan Timur,2018-02-01,True
+CST1550,Laki-laki,35-44,Jawa Tengah,2021-04-17,False
+CST1551,Perempuan,35-44,Lampung,2020-02-18,False
+CST1552,Laki-laki,55+,Jawa Barat,2022-01-06,False
+CST1553,Laki-laki,18-24,DKI Jakarta,2020-07-04,False
+CST1554,Perempuan,35-44,DKI Jakarta,2019-07-03,True
+CST1555,Perempuan,25-34,Jawa Timur,2023-03-09,False
+CST1556,Perempuan,35-44,Papua,2023-09-28,True
+CST1557,Laki-laki,25-34,Banten,2022-08-31,False
+CST1558,Perempuan,55+,Jawa Barat,2021-03-02,False
+CST1559,Perempuan,35-44,DI Yogyakarta,2023-07-24,False
+CST1560,Laki-laki,55+,Sulawesi Selatan,2023-01-08,False
+CST1561,Perempuan,35-44,DKI Jakarta,2018-12-10,False
+CST1562,Perempuan,45-54,Bali,2021-04-14,False
+CST1563,Perempuan,35-44,Jawa Barat,2023-08-21,False
+CST1564,Laki-laki,25-34,DKI Jakarta,2020-08-02,True
+CST1565,Perempuan,18-24,Jawa Barat,2020-07-14,False
+CST1566,Laki-laki,25-34,Jawa Timur,2023-08-13,False
+CST1567,Perempuan,<18,Jawa Timur,2021-08-23,True
+CST1568,Laki-laki,25-34,Jawa Barat,2023-06-27,True
+CST1569,Perempuan,25-34,DKI Jakarta,2022-11-23,False
+CST1570,Perempuan,25-34,Sulawesi Selatan,2023-04-24,False
+CST1571,Laki-laki,55+,Papua,2018-02-21,False
+CST1572,Perempuan,45-54,Sulawesi Selatan,2018-10-22,False
+CST1573,Perempuan,18-24,Jawa Barat,2019-04-10,False
+CST1574,Laki-laki,25-34,Jawa Barat,2022-07-28,False
+CST1575,Perempuan,25-34,DKI Jakarta,2019-09-26,True
+CST1576,Perempuan,25-34,DKI Jakarta,2021-09-16,False
+CST1577,Laki-laki,35-44,Jawa Tengah,2022-03-05,False
+CST1578,Laki-laki,25-34,Jawa Tengah,2018-07-29,False
+CST1579,Laki-laki,25-34,Sumatera Utara,2023-09-07,False
+CST1580,Laki-laki,35-44,Banten,2018-08-26,False
+CST1581,Perempuan,35-44,Jawa Barat,2018-12-02,False
+CST1582,Laki-laki,18-24,Jawa Barat,2022-04-26,False
+CST1583,Perempuan,35-44,Banten,2019-05-15,True
+CST1584,Perempuan,25-34,Jawa Barat,2022-04-14,False
+CST1585,Laki-laki,18-24,DKI Jakarta,2020-03-01,False
+CST1586,Perempuan,18-24,Jawa Barat,2021-02-09,False
+CST1587,Perempuan,25-34,Jawa Barat,2018-08-17,False
+CST1588,Perempuan,25-34,DKI Jakarta,2018-05-30,False
+CST1589,Laki-laki,18-24,Kalimantan Timur,2022-11-14,False
+CST1590,Laki-laki,35-44,Kalimantan Timur,2022-06-13,False
+CST1591,Perempuan,35-44,DKI Jakarta,2018-11-29,False
+CST1592,Perempuan,18-24,DKI Jakarta,2018-06-23,False
+CST1593,Perempuan,18-24,Sumatera Utara,2021-09-28,False
+CST1594,Perempuan,35-44,DKI Jakarta,2020-12-20,False
+CST1595,Laki-laki,<18,Jawa Barat,2020-03-29,False
+CST1596,Perempuan,45-54,DKI Jakarta,2022-08-29,False
+CST1597,Laki-laki,25-34,Jawa Barat,2022-06-01,True
+CST1598,Laki-laki,25-34,Bali,2019-09-16,False
+CST1599,Perempuan,18-24,Bali,2019-08-01,False
+CST1600,Laki-laki,<18,DKI Jakarta,2019-02-27,True
+CST1601,Perempuan,18-24,Jawa Barat,2021-10-26,False
+CST1602,Perempuan,18-24,DKI Jakarta,2021-05-14,False
+CST1603,Laki-laki,25-34,DKI Jakarta,2020-01-24,False
+CST1604,Perempuan,18-24,Papua,2020-01-17,False
+CST1605,Perempuan,25-34,Banten,2019-11-19,False
+CST1606,Perempuan,25-34,Jawa Tengah,2019-12-24,False
+CST1607,Laki-laki,18-24,Sulawesi Selatan,2022-04-16,False
+CST1608,Laki-laki,18-24,Kalimantan Timur,2020-01-17,False
+CST1609,Perempuan,18-24,Bali,2018-08-30,False
+CST1610,Laki-laki,<18,DKI Jakarta,2019-12-09,False
+CST1611,Laki-laki,35-44,DKI Jakarta,2019-03-11,False
+CST1612,Perempuan,25-34,Banten,2020-02-20,False
+CST1613,Laki-laki,35-44,Jawa Barat,2019-04-29,False
+CST1614,Perempuan,25-34,Papua,2022-03-14,True
+CST1615,Laki-laki,25-34,Banten,2018-06-19,False
+CST1616,Perempuan,25-34,Aceh,2020-10-17,False
+CST1617,Perempuan,35-44,DKI Jakarta,2020-05-18,False
+CST1618,Laki-laki,18-24,DI Yogyakarta,2020-04-27,True
+CST1619,Laki-laki,18-24,Jawa Barat,2022-02-06,True
+CST1620,Perempuan,25-34,Papua,2019-11-27,False
+CST1621,Perempuan,25-34,DKI Jakarta,2018-02-01,True
+CST1622,Perempuan,25-34,Jawa Timur,2018-06-26,False
+CST1623,Laki-laki,25-34,Bali,2023-09-06,False
+CST1624,Laki-laki,25-34,Jawa Timur,2022-02-11,False
+CST1625,Perempuan,25-34,Jawa Timur,2018-03-07,False
+CST1626,Perempuan,25-34,Papua,2018-05-13,False
+CST1627,Perempuan,35-44,Jawa Timur,2023-04-13,False
+CST1628,Perempuan,35-44,Jawa Tengah,2020-07-04,True
+CST1629,Perempuan,25-34,DKI Jakarta,2023-04-01,False
+CST1630,Perempuan,35-44,Kalimantan Timur,2023-01-29,False
+CST1631,Laki-laki,45-54,Banten,2021-09-13,False
+CST1632,Perempuan,25-34,Jawa Timur,2019-08-08,True
+CST1633,Perempuan,25-34,DKI Jakarta,2021-02-22,True
+CST1634,Laki-laki,35-44,Jawa Tengah,2022-10-15,False
+CST1635,Perempuan,25-34,DKI Jakarta,2023-03-08,False
+CST1636,Perempuan,18-24,DKI Jakarta,2020-08-31,False
+CST1637,Perempuan,45-54,Jawa Tengah,2021-12-13,False
+CST1638,Perempuan,18-24,DKI Jakarta,2018-08-22,False
+CST1639,Perempuan,35-44,DKI Jakarta,2022-01-17,False
+CST1640,Laki-laki,35-44,Banten,2022-05-13,False
+CST1641,Perempuan,55+,DKI Jakarta,2020-02-10,False
+CST1642,Perempuan,18-24,Jawa Barat,2018-11-02,False
+CST1643,Perempuan,25-34,DKI Jakarta,2018-01-02,False
+CST1644,Laki-laki,25-34,Jawa Tengah,2018-09-28,False
+CST1645,Laki-laki,25-34,Banten,2019-02-25,True
+CST1646,Perempuan,18-24,Sumatera Utara,2020-05-13,False
+CST1647,Perempuan,25-34,Jawa Barat,2023-02-20,True
+CST1648,Perempuan,25-34,DKI Jakarta,2020-10-06,True
+CST1649,Perempuan,18-24,DKI Jakarta,2020-11-26,False
+CST1650,Perempuan,25-34,Jawa Timur,2018-04-17,False
+CST1651,Perempuan,35-44,Riau,2023-01-23,False
+CST1652,Perempuan,35-44,DKI Jakarta,2021-02-07,False
+CST1653,Laki-laki,45-54,Jawa Barat,2019-07-03,False
+CST1654,Perempuan,25-34,DKI Jakarta,2022-06-09,False
+CST1655,Perempuan,55+,Jawa Tengah,2023-01-12,False
+CST1656,Laki-laki,45-54,Banten,2022-02-20,False
+CST1657,Laki-laki,18-24,Banten,2021-10-09,True
+CST1658,Laki-laki,18-24,DI Yogyakarta,2018-01-19,False
+CST1659,Perempuan,25-34,Jawa Timur,2020-05-08,False
+CST1660,Laki-laki,25-34,DKI Jakarta,2021-11-17,True
+CST1661,Perempuan,25-34,Jawa Barat,2021-07-08,False
+CST1662,Laki-laki,25-34,Banten,2019-02-14,True
+CST1663,Laki-laki,35-44,Jawa Tengah,2021-11-27,True
+CST1664,Perempuan,25-34,Jawa Tengah,2022-08-21,False
+CST1665,Laki-laki,18-24,Banten,2019-09-16,False
+CST1666,Perempuan,35-44,Banten,2019-10-18,False
+CST1667,Perempuan,18-24,DI Yogyakarta,2020-02-07,False
+CST1668,Perempuan,55+,Jawa Tengah,2018-01-18,False
+CST1669,Laki-laki,18-24,Sulawesi Selatan,2022-12-22,False
+CST1670,Perempuan,55+,Jawa Barat,2022-11-16,False
+CST1671,Perempuan,18-24,Banten,2018-01-08,True
+CST1672,Perempuan,18-24,Sumatera Selatan,2019-12-06,False
+CST1673,Perempuan,18-24,Jawa Barat,2021-09-03,False
+CST1674,Perempuan,35-44,Sulawesi Selatan,2021-03-05,False
+CST1675,Perempuan,35-44,Sumatera Utara,2019-06-15,False
+CST1676,Perempuan,25-34,DKI Jakarta,2023-07-15,False
+CST1677,Perempuan,45-54,Jawa Tengah,2022-09-12,True
+CST1678,Laki-laki,25-34,DKI Jakarta,2022-10-27,False
+CST1679,Laki-laki,25-34,Aceh,2021-09-08,False
+CST1680,Laki-laki,35-44,Bali,2022-12-02,False
+CST1681,Laki-laki,18-24,DKI Jakarta,2022-08-13,False
+CST1682,Laki-laki,25-34,DKI Jakarta,2022-12-08,True
+CST1683,Perempuan,45-54,Jawa Tengah,2018-02-13,False
+CST1684,Laki-laki,45-54,Jawa Barat,2019-05-04,False
+CST1685,Perempuan,55+,DKI Jakarta,2018-06-30,True
+CST1686,Laki-laki,45-54,Jawa Tengah,2019-09-20,False
+CST1687,Laki-laki,18-24,Jawa Barat,2020-08-14,False
+CST1688,Laki-laki,35-44,DKI Jakarta,2022-03-29,False
+CST1689,Laki-laki,25-34,Bali,2021-01-20,False
+CST1690,Perempuan,55+,Lampung,2022-11-17,False
+CST1691,Perempuan,25-34,Sulawesi Selatan,2019-10-13,False
+CST1692,Laki-laki,25-34,Bali,2023-02-20,False
+CST1693,Perempuan,25-34,DKI Jakarta,2021-06-21,True
+CST1694,Perempuan,25-34,Jawa Barat,2018-12-07,True
+CST1695,Perempuan,18-24,DKI Jakarta,2022-12-14,False
+CST1696,Perempuan,45-54,Sulawesi Selatan,2021-09-16,False
+CST1697,Perempuan,35-44,Riau,2019-03-25,False
+CST1698,Perempuan,18-24,Sumatera Utara,2021-12-12,False
+CST1699,Perempuan,35-44,DI Yogyakarta,2018-03-18,False
+CST1700,Laki-laki,25-34,Banten,2020-06-14,False
+CST1701,Laki-laki,25-34,Jawa Barat,2019-07-03,False
+CST1702,Perempuan,18-24,Jawa Timur,2020-03-08,False
+CST1703,Perempuan,35-44,DKI Jakarta,2021-12-23,False
+CST1704,Perempuan,35-44,DKI Jakarta,2022-02-17,True
+CST1705,Perempuan,25-34,Banten,2020-03-25,False
+CST1706,Laki-laki,25-34,Jawa Timur,2022-05-03,False
+CST1707,Perempuan,18-24,Jawa Tengah,2019-10-08,False
+CST1708,Perempuan,25-34,Jawa Tengah,2022-12-31,False
+CST1709,Laki-laki,18-24,Jawa Barat,2019-12-21,True
+CST1710,Perempuan,18-24,Jawa Timur,2022-03-03,False
+CST1711,Perempuan,35-44,Jawa Timur,2020-12-05,False
+CST1712,Laki-laki,45-54,Jawa Barat,2022-01-06,False
+CST1713,Perempuan,25-34,Bali,2019-10-10,False
+CST1714,Laki-laki,18-24,Jawa Timur,2020-03-02,False
+CST1715,Perempuan,25-34,Jawa Tengah,2019-08-02,False
+CST1716,Laki-laki,45-54,Sumatera Selatan,2023-08-11,False
+CST1717,Perempuan,35-44,DI Yogyakarta,2019-04-05,False
+CST1718,Perempuan,45-54,Sumatera Selatan,2021-03-07,False
+CST1719,Laki-laki,25-34,Jawa Barat,2018-02-13,False
+CST1720,Perempuan,35-44,DKI Jakarta,2022-03-14,False
+CST1721,Perempuan,18-24,Jawa Barat,2020-09-09,False
+CST1722,Laki-laki,25-34,Jawa Barat,2019-09-25,False
+CST1723,Laki-laki,25-34,Sumatera Selatan,2021-06-11,False
+CST1724,Perempuan,25-34,Banten,2019-09-15,True
+CST1725,Perempuan,45-54,DKI Jakarta,2023-06-01,True
+CST1726,Laki-laki,45-54,DKI Jakarta,2018-12-27,False
+CST1727,Laki-laki,18-24,DKI Jakarta,2018-07-29,False
+CST1728,Laki-laki,18-24,Banten,2020-07-19,False
+CST1729,Perempuan,25-34,Sumatera Utara,2022-05-26,True
+CST1730,Laki-laki,18-24,Kalimantan Timur,2019-05-04,False
+CST1731,Perempuan,25-34,Riau,2019-08-24,True
+CST1732,Perempuan,45-54,DKI Jakarta,2020-02-13,False
+CST1733,Laki-laki,55+,Jawa Barat,2020-05-27,True
+CST1734,Perempuan,25-34,Jawa Barat,2022-01-27,False
+CST1735,Laki-laki,35-44,Jawa Barat,2019-12-01,True
+CST1736,Perempuan,25-34,Lampung,2023-05-12,True
+CST1737,Laki-laki,18-24,Jawa Tengah,2018-09-13,False
+CST1738,Perempuan,25-34,Sumatera Utara,2021-03-19,True
+CST1739,Perempuan,25-34,Jawa Timur,2019-01-27,False
+CST1740,Laki-laki,35-44,DKI Jakarta,2020-09-19,False
+CST1741,Laki-laki,18-24,DKI Jakarta,2020-04-24,True
+CST1742,Laki-laki,25-34,Jawa Tengah,2018-05-19,False
+CST1743,Laki-laki,25-34,Sumatera Utara,2018-04-13,False
+CST1744,Perempuan,55+,DKI Jakarta,2021-06-19,False
+CST1745,Perempuan,25-34,Sumatera Utara,2021-02-14,False
+CST1746,Perempuan,35-44,Bali,2021-05-22,True
+CST1747,Perempuan,35-44,Jawa Timur,2019-04-29,False
+CST1748,Perempuan,18-24,Sumatera Utara,2018-08-12,True
+CST1749,Perempuan,25-34,Jawa Timur,2021-07-17,False
+CST1750,Perempuan,45-54,Banten,2023-01-23,False
+CST1751,Laki-laki,25-34,Sulawesi Selatan,2023-02-28,True
+CST1752,Laki-laki,45-54,Papua,2022-01-04,False
+CST1753,Perempuan,18-24,Jawa Barat,2019-10-06,False
+CST1754,Perempuan,18-24,Jawa Timur,2021-06-09,False
+CST1755,Perempuan,45-54,DKI Jakarta,2019-04-03,True
+CST1756,Laki-laki,35-44,DKI Jakarta,2022-06-16,False
+CST1757,Perempuan,55+,Banten,2019-09-03,False
+CST1758,Laki-laki,35-44,Lampung,2018-07-26,True
+CST1759,Laki-laki,45-54,Jawa Barat,2022-03-24,False
+CST1760,Laki-laki,35-44,DKI Jakarta,2022-01-06,False
+CST1761,Laki-laki,35-44,Jawa Barat,2020-07-05,False
+CST1762,Perempuan,25-34,Jawa Timur,2021-12-02,False
+CST1763,Laki-laki,25-34,Jawa Barat,2021-03-27,False
+CST1764,Perempuan,45-54,Jawa Barat,2020-05-01,False
+CST1765,Perempuan,25-34,Sumatera Utara,2019-03-17,False
+CST1766,Laki-laki,25-34,DKI Jakarta,2019-12-21,False
+CST1767,Laki-laki,25-34,Jawa Tengah,2019-08-08,False
+CST1768,Perempuan,25-34,Bali,2023-07-08,False
+CST1769,Perempuan,25-34,Jawa Barat,2018-03-05,False
+CST1770,Laki-laki,18-24,Jawa Tengah,2020-02-07,False
+CST1771,Laki-laki,45-54,Banten,2019-07-14,False
+CST1772,Perempuan,25-34,Banten,2022-09-30,False
+CST1773,Perempuan,25-34,Jawa Timur,2019-11-01,True
+CST1774,Perempuan,18-24,Jawa Barat,2022-03-23,True
+CST1775,Perempuan,<18,Kalimantan Timur,2021-06-25,True
+CST1776,Laki-laki,18-24,Sulawesi Selatan,2019-09-10,False
+CST1777,Laki-laki,35-44,Jawa Barat,2023-06-18,False
+CST1778,Perempuan,18-24,DKI Jakarta,2021-01-26,True
+CST1779,Perempuan,45-54,DKI Jakarta,2021-07-15,False
+CST1780,Laki-laki,18-24,DKI Jakarta,2020-12-19,True
+CST1781,Perempuan,18-24,Jawa Tengah,2021-03-09,True
+CST1782,Laki-laki,18-24,DKI Jakarta,2023-04-17,False
+CST1783,Laki-laki,<18,Jawa Barat,2021-09-13,False
+CST1784,Laki-laki,35-44,Sulawesi Selatan,2019-04-09,False
+CST1785,Laki-laki,45-54,Jawa Barat,2022-07-19,False
+CST1786,Perempuan,25-34,Sulawesi Selatan,2023-05-03,False
+CST1787,Perempuan,18-24,Sumatera Utara,2018-03-01,False
+CST1788,Laki-laki,18-24,Jawa Barat,2018-11-29,False
+CST1789,Laki-laki,25-34,Sumatera Utara,2018-03-17,True
+CST1790,Perempuan,55+,Sumatera Utara,2022-11-14,False
+CST1791,Laki-laki,18-24,Jawa Barat,2018-07-09,False
+CST1792,Perempuan,35-44,DKI Jakarta,2023-03-28,False
+CST1793,Laki-laki,25-34,Jawa Timur,2018-10-23,False
+CST1794,Perempuan,18-24,Lampung,2018-06-26,False
+CST1795,Laki-laki,25-34,Banten,2020-03-10,False
+CST1796,Laki-laki,18-24,DKI Jakarta,2020-03-16,True
+CST1797,Laki-laki,35-44,Banten,2022-10-09,False
+CST1798,Laki-laki,18-24,Jawa Timur,2018-08-03,False
+CST1799,Perempuan,35-44,Jawa Tengah,2023-02-23,True
+CST1800,Perempuan,18-24,Sumatera Utara,2019-08-20,False
+CST1801,Laki-laki,55+,Jawa Timur,2022-09-14,False
+CST1802,Laki-laki,18-24,Bali,2021-09-17,False
+CST1803,Perempuan,45-54,Sumatera Utara,2018-05-08,False
+CST1804,Perempuan,35-44,Jawa Tengah,2021-07-16,False
+CST1805,Perempuan,55+,DKI Jakarta,2022-04-08,False
+CST1806,Perempuan,25-34,Kalimantan Timur,2022-11-13,True
+CST1807,Perempuan,35-44,Riau,2019-09-11,False
+CST1808,Perempuan,25-34,DKI Jakarta,2018-05-22,False
+CST1809,Perempuan,18-24,Jawa Timur,2018-09-02,False
+CST1810,Perempuan,25-34,Jawa Barat,2021-08-06,True
+CST1811,Laki-laki,18-24,Sulawesi Selatan,2022-09-11,False
+CST1812,Laki-laki,55+,Sumatera Utara,2021-02-09,False
+CST1813,Laki-laki,18-24,DKI Jakarta,2023-03-25,False
+CST1814,Perempuan,25-34,DI Yogyakarta,2019-02-25,False
+CST1815,Perempuan,25-34,DKI Jakarta,2018-01-07,True
+CST1816,Perempuan,25-34,Bali,2022-03-29,False
+CST1817,Laki-laki,35-44,Jawa Timur,2019-11-02,False
+CST1818,Perempuan,18-24,Jawa Barat,2019-02-20,False
+CST1819,Perempuan,25-34,DKI Jakarta,2020-10-03,False
+CST1820,Laki-laki,18-24,DKI Jakarta,2022-10-03,True
+CST1821,Perempuan,45-54,Banten,2019-03-04,True
+CST1822,Perempuan,35-44,Jawa Tengah,2018-11-30,False
+CST1823,Perempuan,55+,DKI Jakarta,2019-06-11,False
+CST1824,Perempuan,18-24,DKI Jakarta,2021-04-10,False
+CST1825,Perempuan,18-24,DKI Jakarta,2022-10-20,False
+CST1826,Perempuan,18-24,Sumatera Utara,2022-07-31,False
+CST1827,Perempuan,<18,Sumatera Utara,2022-04-05,False
+CST1828,Perempuan,18-24,DKI Jakarta,2023-07-22,False
+CST1829,Laki-laki,35-44,Jawa Tengah,2022-07-13,True
+CST1830,Perempuan,18-24,DKI Jakarta,2019-03-30,False
+CST1831,Laki-laki,25-34,Sumatera Selatan,2020-01-16,False
+CST1832,Laki-laki,45-54,Sumatera Selatan,2023-03-19,False
+CST1833,Perempuan,35-44,Banten,2020-07-17,True
+CST1834,Perempuan,25-34,Lampung,2020-04-27,False
+CST1835,Laki-laki,25-34,Bali,2020-05-17,False
+CST1836,Laki-laki,25-34,Bali,2020-02-13,False
+CST1837,Laki-laki,18-24,Jawa Tengah,2019-06-27,False
+CST1838,Laki-laki,25-34,Jawa Barat,2018-11-18,False
+CST1839,Laki-laki,25-34,DKI Jakarta,2020-02-25,False
+CST1840,Perempuan,35-44,Jawa Barat,2019-06-24,False
+CST1841,Laki-laki,35-44,Jawa Tengah,2022-11-24,False
+CST1842,Perempuan,25-34,DKI Jakarta,2019-03-25,False
+CST1843,Laki-laki,25-34,Jawa Barat,2019-05-05,False
+CST1844,Perempuan,18-24,Jawa Timur,2023-03-21,False
+CST1845,Laki-laki,35-44,Jawa Barat,2019-04-09,False
+CST1846,Laki-laki,25-34,Jawa Tengah,2018-11-10,False
+CST1847,Laki-laki,18-24,Lampung,2023-05-10,False
+CST1848,Perempuan,18-24,Sumatera Utara,2019-01-20,False
+CST1849,Perempuan,18-24,Banten,2018-10-22,False
+CST1850,Laki-laki,35-44,Jawa Tengah,2021-05-23,False
+CST1851,Perempuan,18-24,Jawa Timur,2020-02-01,False
+CST1852,Laki-laki,25-34,DKI Jakarta,2021-01-03,True
+CST1853,Perempuan,25-34,Sumatera Selatan,2022-10-04,False
+CST1854,Perempuan,25-34,Jawa Barat,2021-05-07,False
+CST1855,Laki-laki,45-54,DKI Jakarta,2023-04-27,False
+CST1856,Laki-laki,45-54,Sulawesi Selatan,2018-08-16,False
+CST1857,Laki-laki,25-34,DKI Jakarta,2019-02-15,True
+CST1858,Laki-laki,<18,Jawa Barat,2019-11-22,False
+CST1859,Perempuan,25-34,DKI Jakarta,2020-05-27,False
+CST1860,Laki-laki,25-34,DKI Jakarta,2020-02-26,False
+CST1861,Laki-laki,25-34,DKI Jakarta,2021-09-12,False
+CST1862,Laki-laki,25-34,DKI Jakarta,2022-10-06,False
+CST1863,Perempuan,18-24,Banten,2023-06-10,False
+CST1864,Perempuan,25-34,Kalimantan Timur,2020-05-28,False
+CST1865,Laki-laki,18-24,Jawa Barat,2022-05-27,True
+CST1866,Laki-laki,35-44,DI Yogyakarta,2022-06-02,False
+CST1867,Laki-laki,25-34,DKI Jakarta,2018-03-12,False
+CST1868,Perempuan,35-44,Jawa Barat,2018-11-02,True
+CST1869,Laki-laki,18-24,DKI Jakarta,2020-02-01,True
+CST1870,Perempuan,25-34,Jawa Tengah,2019-08-11,True
+CST1871,Perempuan,35-44,Jawa Timur,2022-05-28,False
+CST1872,Perempuan,18-24,Jawa Tengah,2018-04-12,False
+CST1873,Laki-laki,35-44,Sulawesi Selatan,2022-06-18,False
+CST1874,Perempuan,25-34,Jawa Tengah,2022-05-24,True
+CST1875,Perempuan,25-34,Jawa Tengah,2018-07-12,False
+CST1876,Laki-laki,25-34,Riau,2020-12-21,False
+CST1877,Laki-laki,25-34,Jawa Barat,2018-10-27,True
+CST1878,Laki-laki,25-34,Jawa Barat,2019-03-30,False
+CST1879,Laki-laki,25-34,Sumatera Utara,2019-09-11,False
+CST1880,Laki-laki,35-44,Jawa Tengah,2019-09-29,False
+CST1881,Perempuan,25-34,DKI Jakarta,2020-02-18,False
+CST1882,Laki-laki,18-24,Jawa Barat,2022-01-19,False
+CST1883,Perempuan,18-24,Jawa Timur,2023-08-07,True
+CST1884,Laki-laki,<18,Jawa Timur,2022-07-06,False
+CST1885,Perempuan,18-24,DKI Jakarta,2018-12-03,False
+CST1886,Laki-laki,35-44,Lampung,2023-09-11,False
+CST1887,Perempuan,35-44,Sulawesi Selatan,2023-06-18,False
+CST1888,Laki-laki,18-24,Jawa Timur,2023-07-01,False
+CST1889,Laki-laki,55+,Banten,2022-11-18,False
+CST1890,Perempuan,25-34,Sumatera Selatan,2020-12-07,False
+CST1891,Laki-laki,45-54,DKI Jakarta,2023-07-25,False
+CST1892,Perempuan,35-44,Jawa Barat,2021-06-27,False
+CST1893,Perempuan,35-44,Jawa Tengah,2021-06-03,False
+CST1894,Perempuan,18-24,Bali,2021-07-19,False
+CST1895,Perempuan,18-24,DKI Jakarta,2018-11-24,False
+CST1896,Perempuan,<18,Papua,2020-03-07,False
+CST1897,Laki-laki,35-44,Jawa Timur,2021-04-18,False
+CST1898,Perempuan,25-34,Jawa Barat,2019-10-27,True
+CST1899,Perempuan,35-44,Jawa Barat,2020-08-20,False
+CST1900,Laki-laki,25-34,DKI Jakarta,2022-06-18,False
+CST1901,Laki-laki,35-44,Bali,2021-10-25,False
+CST1902,Perempuan,18-24,Aceh,2021-06-22,False
+CST1903,Perempuan,18-24,Jawa Timur,2021-03-29,False
+CST1904,Laki-laki,25-34,Aceh,2019-01-08,False
+CST1905,Laki-laki,25-34,Bali,2018-10-12,False
+CST1906,Perempuan,25-34,Jawa Timur,2020-03-17,False
+CST1907,Laki-laki,35-44,Banten,2019-10-09,False
+CST1908,Perempuan,18-24,Jawa Timur,2022-05-24,False
+CST1909,Perempuan,25-34,Jawa Tengah,2018-04-06,True
+CST1910,Laki-laki,35-44,DKI Jakarta,2018-10-01,False
+CST1911,Perempuan,18-24,Banten,2021-04-15,True
+CST1912,Perempuan,45-54,DKI Jakarta,2022-11-08,False
+CST1913,Perempuan,55+,Bali,2020-02-23,False
+CST1914,Perempuan,18-24,Bali,2021-07-24,False
+CST1915,Laki-laki,18-24,Jawa Barat,2018-05-12,True
+CST1916,Perempuan,25-34,Jawa Barat,2021-10-22,True
+CST1917,Laki-laki,35-44,Jawa Timur,2021-02-23,True
+CST1918,Laki-laki,25-34,Jawa Tengah,2022-12-16,False
+CST1919,Laki-laki,25-34,Jawa Barat,2023-07-24,False
+CST1920,Laki-laki,35-44,Jawa Tengah,2020-03-18,True
+CST1921,Perempuan,18-24,Jawa Barat,2020-01-14,False
+CST1922,Laki-laki,35-44,DKI Jakarta,2018-02-20,False
+CST1923,Perempuan,35-44,DKI Jakarta,2021-03-27,False
+CST1924,Perempuan,25-34,DKI Jakarta,2018-02-25,False
+CST1925,Perempuan,45-54,Bali,2020-01-14,False
+CST1926,Laki-laki,35-44,Aceh,2019-03-19,False
+CST1927,Perempuan,18-24,Jawa Timur,2023-04-19,False
+CST1928,Laki-laki,25-34,Jawa Timur,2022-07-20,True
+CST1929,Laki-laki,25-34,DKI Jakarta,2018-03-21,False
+CST1930,Perempuan,18-24,Jawa Tengah,2019-01-12,False
+CST1931,Laki-laki,55+,DKI Jakarta,2019-03-17,True
+CST1932,Laki-laki,18-24,Jawa Tengah,2018-05-06,False
+CST1933,Perempuan,35-44,Riau,2022-09-14,False
+CST1934,Laki-laki,25-34,DKI Jakarta,2018-08-07,False
+CST1935,Perempuan,<18,Sulawesi Selatan,2020-08-05,False
+CST1936,Laki-laki,45-54,DKI Jakarta,2018-10-05,False
+CST1937,Laki-laki,35-44,Jawa Barat,2019-08-18,False
+CST1938,Laki-laki,25-34,DKI Jakarta,2020-07-23,False
+CST1939,Laki-laki,18-24,Jawa Barat,2023-07-12,False
+CST1940,Laki-laki,18-24,DKI Jakarta,2018-05-21,False
+CST1941,Perempuan,25-34,Jawa Barat,2022-06-19,False
+CST1942,Perempuan,18-24,Jawa Timur,2020-05-26,False
+CST1943,Perempuan,25-34,Jawa Barat,2022-09-26,False
+CST1944,Laki-laki,55+,Banten,2018-04-20,True
+CST1945,Perempuan,25-34,Lampung,2020-12-11,False
+CST1946,Perempuan,45-54,Jawa Timur,2023-06-17,True
+CST1947,Perempuan,25-34,DKI Jakarta,2021-05-07,False
+CST1948,Laki-laki,25-34,Jawa Barat,2020-03-06,False
+CST1949,Perempuan,35-44,Kalimantan Timur,2023-07-23,True
+CST1950,Perempuan,25-34,Jawa Tengah,2019-12-30,True
+CST1951,Laki-laki,45-54,Jawa Timur,2022-03-18,False
+CST1952,Perempuan,18-24,DKI Jakarta,2020-11-06,False
+CST1953,Laki-laki,18-24,Jawa Timur,2018-11-11,False
+CST1954,Perempuan,35-44,Jawa Barat,2018-03-18,False
+CST1955,Perempuan,25-34,Riau,2022-06-29,False
+CST1956,Perempuan,45-54,DI Yogyakarta,2019-12-13,True
+CST1957,Perempuan,45-54,DKI Jakarta,2022-03-18,False
+CST1958,Laki-laki,18-24,Jawa Timur,2023-02-11,False
+CST1959,Perempuan,25-34,Jawa Barat,2020-05-03,False
+CST1960,Perempuan,25-34,Jawa Timur,2021-03-07,True
+CST1961,Laki-laki,25-34,DI Yogyakarta,2022-05-17,False
+CST1962,Perempuan,35-44,Jawa Timur,2023-03-28,False
+CST1963,Perempuan,18-24,Jawa Barat,2018-09-22,False
+CST1964,Laki-laki,25-34,DKI Jakarta,2018-11-29,False
+CST1965,Laki-laki,35-44,Bali,2020-12-22,True
+CST1966,Laki-laki,18-24,Jawa Tengah,2020-03-30,False
+CST1967,Perempuan,35-44,Jawa Timur,2021-07-26,True
+CST1968,Perempuan,25-34,DKI Jakarta,2022-04-15,False
+CST1969,Perempuan,45-54,Jawa Barat,2021-04-09,False
+CST1970,Perempuan,25-34,Aceh,2022-03-07,False
+CST1971,Perempuan,18-24,Jawa Timur,2018-10-26,True
+CST1972,Perempuan,25-34,Jawa Timur,2021-03-04,False
+CST1973,Laki-laki,18-24,Jawa Timur,2018-09-29,False
+CST1974,Perempuan,55+,Sulawesi Selatan,2019-06-19,False
+CST1975,Laki-laki,18-24,Jawa Barat,2023-09-10,True
+CST1976,Perempuan,35-44,DKI Jakarta,2021-02-18,False
+CST1977,Perempuan,25-34,Jawa Tengah,2018-03-10,False
+CST1978,Laki-laki,25-34,Banten,2020-04-06,False
+CST1979,Perempuan,18-24,Sumatera Utara,2021-03-15,False
+CST1980,Laki-laki,25-34,DI Yogyakarta,2020-09-10,False
+CST1981,Perempuan,25-34,Jawa Barat,2019-04-26,True
+CST1982,Laki-laki,18-24,DKI Jakarta,2023-07-09,False
+CST1983,Perempuan,45-54,Aceh,2021-12-23,False
+CST1984,Laki-laki,18-24,Jawa Timur,2020-11-05,False
+CST1985,Laki-laki,25-34,Jawa Tengah,2019-09-20,False
+CST1986,Laki-laki,25-34,Banten,2018-04-28,False
+CST1987,Laki-laki,18-24,Jawa Tengah,2018-06-11,False
+CST1988,Laki-laki,45-54,DKI Jakarta,2022-08-04,False
+CST1989,Perempuan,25-34,Sulawesi Selatan,2018-06-16,False
+CST1990,Perempuan,18-24,Bali,2018-10-27,False
+CST1991,Laki-laki,25-34,Jawa Tengah,2023-09-07,False
+CST1992,Laki-laki,25-34,Jawa Timur,2019-07-16,False
+CST1993,Perempuan,25-34,DKI Jakarta,2021-09-09,False
+CST1994,Perempuan,35-44,DKI Jakarta,2021-02-18,True
+CST1995,Perempuan,18-24,Jawa Barat,2022-04-01,False
+CST1996,Perempuan,18-24,Jawa Barat,2019-07-15,False
+CST1997,Laki-laki,35-44,Aceh,2021-04-02,False
+CST1998,Laki-laki,18-24,Sulawesi Selatan,2022-08-17,False
+CST1999,Laki-laki,35-44,Banten,2018-11-08,True
+CST2000,Perempuan,18-24,Jawa Timur,2021-10-01,True

@@ -1,0 +1,81 @@
+seller_id,seller_name,tier,province,join_year,seller_rating
+SEL001,Toko_1,Reguler,Jawa Barat,2018,3.8
+SEL002,Toko_2,Silver,Jawa Timur,2019,4.2
+SEL003,Toko_3,Gold,Sumatera Selatan,2023,5.0
+SEL004,Toko_4,Silver,Sumatera Selatan,2023,4.2
+SEL005,Toko_5,Silver,Banten,2022,3.4
+SEL006,Toko_6,Silver,Kalimantan Timur,2022,3.5
+SEL007,Toko_7,Silver,DKI Jakarta,2018,4.3
+SEL008,Toko_8,Reguler,DI Yogyakarta,2019,4.5
+SEL009,Toko_9,Reguler,Jawa Barat,2023,4.5
+SEL010,Toko_10,Platinum,DKI Jakarta,2021,4.4
+SEL011,Toko_11,Reguler,Jawa Barat,2021,4.8
+SEL012,Toko_12,Gold,Jawa Timur,2019,4.1
+SEL013,Toko_13,Official Store,Jawa Barat,2020,4.7
+SEL014,Toko_14,Reguler,Jawa Barat,2018,3.6
+SEL015,Toko_15,Silver,DKI Jakarta,2019,3.9
+SEL016,Toko_16,Silver,Jawa Barat,2021,3.6
+SEL017,Toko_17,Platinum,Jawa Tengah,2022,4.2
+SEL018,Toko_18,Official Store,Jawa Timur,2021,4.3
+SEL019,Toko_19,Gold,Jawa Barat,2022,4.3
+SEL020,Toko_20,Reguler,Sumatera Utara,2018,4.3
+SEL021,Toko_21,Gold,Sumatera Selatan,2022,3.9
+SEL022,Toko_22,Silver,Sulawesi Selatan,2019,4.2
+SEL023,Toko_23,Silver,Jawa Barat,2022,3.7
+SEL024,Toko_24,Reguler,Sumatera Utara,2020,4.8
+SEL025,Toko_25,Reguler,DKI Jakarta,2019,4.2
+SEL026,Toko_26,Gold,DKI Jakarta,2018,4.1
+SEL027,Toko_27,Silver,Jawa Barat,2019,4.9
+SEL028,Toko_28,Reguler,Bali,2020,3.8
+SEL029,Toko_29,Silver,Jawa Barat,2018,3.8
+SEL030,Toko_30,Platinum,DKI Jakarta,2021,3.9
+SEL031,Toko_31,Gold,DKI Jakarta,2020,4.3
+SEL032,Toko_32,Reguler,Kalimantan Timur,2018,4.5
+SEL033,Toko_33,Reguler,Banten,2022,4.6
+SEL034,Toko_34,Reguler,Jawa Barat,2019,5.0
+SEL035,Toko_35,Official Store,Jawa Tengah,2018,3.4
+SEL036,Toko_36,Silver,Jawa Timur,2019,4.5
+SEL037,Toko_37,Silver,Banten,2022,4.1
+SEL038,Toko_38,Silver,Jawa Barat,2018,4.1
+SEL039,Toko_39,Silver,DI Yogyakarta,2021,4.1
+SEL040,Toko_40,Platinum,Jawa Barat,2020,3.9
+SEL041,Toko_41,Silver,Banten,2018,5.0
+SEL042,Toko_42,Reguler,DKI Jakarta,2022,4.6
+SEL043,Toko_43,Reguler,Jawa Barat,2018,4.3
+SEL044,Toko_44,Silver,Jawa Barat,2019,4.8
+SEL045,Toko_45,Official Store,Jawa Tengah,2023,3.7
+SEL046,Toko_46,Reguler,DKI Jakarta,2018,3.8
+SEL047,Toko_47,Platinum,Bali,2021,3.4
+SEL048,Toko_48,Gold,DKI Jakarta,2018,4.0
+SEL049,Toko_49,Reguler,Banten,2020,4.4
+SEL050,Toko_50,Reguler,Bali,2018,4.3
+SEL051,Toko_51,Reguler,Jawa Tengah,2023,4.4
+SEL052,Toko_52,Gold,Sumatera Utara,2019,3.7
+SEL053,Toko_53,Reguler,Banten,2018,4.6
+SEL054,Toko_54,Silver,Jawa Barat,2021,4.4
+SEL055,Toko_55,Silver,Bali,2022,4.6
+SEL056,Toko_56,Gold,Jawa Barat,2018,3.5
+SEL057,Toko_57,Reguler,Jawa Tengah,2018,4.4
+SEL058,Toko_58,Silver,Sumatera Utara,2020,3.8
+SEL059,Toko_59,Silver,Jawa Barat,2021,4.1
+SEL060,Toko_60,Silver,Jawa Barat,2023,4.5
+SEL061,Toko_61,Platinum,Jawa Timur,2022,4.3
+SEL062,Toko_62,Reguler,Bali,2019,4.0
+SEL063,Toko_63,Platinum,Lampung,2018,4.3
+SEL064,Toko_64,Gold,Jawa Tengah,2023,3.7
+SEL065,Toko_65,Silver,Banten,2022,4.8
+SEL066,Toko_66,Gold,Sumatera Selatan,2019,4.2
+SEL067,Toko_67,Silver,DKI Jakarta,2023,4.7
+SEL068,Toko_68,Reguler,Jawa Barat,2021,4.1
+SEL069,Toko_69,Gold,Sumatera Utara,2021,4.1
+SEL070,Toko_70,Silver,Bali,2022,4.0
+SEL071,Toko_71,Gold,Kalimantan Timur,2019,4.7
+SEL072,Toko_72,Reguler,Jawa Timur,2021,4.0
+SEL073,Toko_73,Platinum,DKI Jakarta,2022,4.6
+SEL074,Toko_74,Silver,Jawa Timur,2021,4.1
+SEL075,Toko_75,Reguler,Jawa Barat,2021,3.5
+SEL076,Toko_76,Silver,Jawa Barat,2023,4.1
+SEL077,Toko_77,Gold,Sulawesi Selatan,2023,3.8
+SEL078,Toko_78,Gold,DKI Jakarta,2021,4.3
+SEL079,Toko_79,Silver,Bali,2020,3.8
+SEL080,Toko_80,Platinum,Jawa Timur,2023,4.7
